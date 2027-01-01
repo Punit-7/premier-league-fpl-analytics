@@ -1,174 +1,178 @@
 ﻿player_id,web_name,full_name,price_m,selected_by_percent,status,team_name,position_short,position_name,fixtures,appearances,minutes,points,goals,assists,clean_sheets,bonus,points_per_million
-4,Gabriel,Gabriel dos Santos Magalhães,8.4,31.2,a,Arsenal,DEF,Defender,17,17.0,1530.0,87.0,2.0,1.0,7.0,7.0,10.36
-5,J.Timber,Jurriën Timber,6.5,1.5,a,Arsenal,DEF,Defender,17,12.0,683.0,26.0,1.0,0.0,2.0,0.0,4.0
+5,J.Timber,Jurriën Timber,6.5,1.5,a,Arsenal,DEF,Defender,18,13.0,773.0,27.0,1.0,0.0,2.0,0.0,4.15
+6,Saliba,William Saliba,6.0,2.4,a,Arsenal,DEF,Defender,18,4.0,360.0,11.0,0.0,0.0,0.0,0.0,1.83
+9,Hincapie,Piero Hincapié,5.2,1.3,a,Arsenal,DEF,Defender,18,12.0,464.0,26.0,2.0,0.0,0.0,0.0,5.0
 11,Mosquera,Cristhian Mosquera,5.0,1.0,a,Arsenal,DEF,Defender,11,2.0,168.0,12.0,0.0,0.0,2.0,0.0,2.4
-13,Rice,Declan Rice,7.4,11.4,a,Arsenal,MID,Midfielder,17,16.0,1301.0,69.0,0.0,6.0,7.0,9.0,9.32
-16,Madueke,Noni Madueke,6.2,0.7,a,Arsenal,MID,Midfielder,17,14.0,922.0,42.0,2.0,1.0,4.0,4.0,6.77
+13,Rice,Declan Rice,7.4,11.0,a,Arsenal,MID,Midfielder,18,17.0,1384.0,71.0,0.0,6.0,7.0,9.0,9.59
+15,Ødegaard,Martin Ødegaard,6.9,22.9,a,Arsenal,MID,Midfielder,18,18.0,1473.0,87.0,5.0,2.0,7.0,15.0,12.61
+16,Madueke,Noni Madueke,6.2,0.7,a,Arsenal,MID,Midfielder,18,15.0,998.0,48.0,2.0,2.0,4.0,5.0,7.74
 21,Nørgaard,Christian Nørgaard,4.8,0.0,i,Everton,MID,Midfielder,11,2.0,10.0,1.0,0.0,0.0,0.0,0.0,0.21
-26,Havertz,Kai Havertz,7.5,7.9,a,Arsenal,FWD,Forward,17,17.0,1232.0,74.0,7.0,1.0,6.0,12.0,9.87
-34,Pau,Pau Torres,4.4,0.4,a,Aston Villa,DEF,Defender,16,13.0,935.0,32.0,0.0,1.0,2.0,1.0,7.27
+26,Havertz,Kai Havertz,7.6,9.3,a,Arsenal,FWD,Forward,18,18.0,1308.0,79.0,7.0,2.0,6.0,12.0,10.39
+34,Pau,Pau Torres,4.4,0.4,a,Aston Villa,DEF,Defender,18,14.0,1025.0,38.0,1.0,1.0,2.0,1.0,8.64
 35,Bogarde,Lamare Bogarde,4.8,0.0,a,Aston Villa,MID,Midfielder,11,1.0,16.0,1.0,0.0,0.0,0.0,0.0,0.21
+36,Maatsen,Ian Maatsen,4.4,0.7,a,Aston Villa,DEF,Defender,18,15.0,1315.0,44.0,0.0,0.0,5.0,1.0,10.0
 44,Bailey,Leon Bailey,5.4,0.0,u,Aston Villa,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-45,McGinn,John McGinn,5.3,3.0,a,Aston Villa,MID,Midfielder,17,17.0,1331.0,61.0,2.0,5.0,5.0,5.0,11.51
-47,Kamara,Boubacar Kamara,4.9,0.3,a,Aston Villa,MID,Midfielder,17,16.0,1376.0,51.0,0.0,1.0,7.0,0.0,10.41
+45,McGinn,John McGinn,5.3,3.0,a,Aston Villa,MID,Midfielder,18,18.0,1421.0,75.0,3.0,6.0,5.0,7.0,14.15
+47,Kamara,Boubacar Kamara,4.9,0.3,a,Aston Villa,MID,Midfielder,18,17.0,1456.0,55.0,0.0,1.0,7.0,0.0,11.22
 49,Iling Jr,Samuel Iling-Junior,5.0,0.0,u,Aston Villa,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-53,Manzambi,Johan Manzambi,6.3,10.9,a,Aston Villa,MID,Midfielder,17,14.0,961.0,83.0,3.0,8.0,4.0,14.0,13.17
+54,Gomes,Joao Gomes,5.5,0.1,a,Aston Villa,MID,Midfielder,16,12.0,748.0,38.0,2.0,2.0,2.0,6.0,6.91
 55,Watkins,Ollie Watkins,7.8,2.1,u,Aston Villa,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 59,Dennis,Will Dennis,4.0,0.1,u,AFC Bournemouth,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 65,J.Araujo,Julián Araujo Zúñiga,4.4,0.0,a,AFC Bournemouth,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-67,Rayan,Rayan Vitor Simplício Rocha,6.3,1.7,a,AFC Bournemouth,MID,Midfielder,17,17.0,1375.0,45.0,1.0,0.0,5.0,0.0,7.14
-71,Cook,Lewis Cook,4.8,0.1,a,AFC Bournemouth,MID,Midfielder,16,13.0,458.0,21.0,0.0,1.0,4.0,0.0,4.38
+71,Cook,Lewis Cook,4.8,0.1,a,AFC Bournemouth,MID,Midfielder,18,14.0,548.0,24.0,0.0,1.0,5.0,0.0,5.0
+72,Gannon-Doak,Ben Gannon-Doak,4.7,0.0,i,AFC Bournemouth,MID,Midfielder,15,10.0,105.0,10.0,0.0,0.0,0.0,0.0,2.13
 76,Tóth.A,Alex Tóth,4.8,0.0,i,AFC Bournemouth,MID,Midfielder,11,2.0,17.0,2.0,0.0,0.0,0.0,0.0,0.42
 77,Adli,Amine Adli,4.8,0.0,a,AFC Bournemouth,MID,Midfielder,17,9.0,212.0,19.0,1.0,0.0,2.0,2.0,3.96
+85,Van den Berg,Sepp van den Berg,4.9,1.0,a,Brentford,DEF,Defender,18,12.0,1038.0,53.0,0.0,0.0,5.0,5.0,10.82
 90,Hickey,Aaron Hickey,4.4,0.0,i,Brentford,DEF,Defender,11,10.0,350.0,9.0,0.0,0.0,0.0,0.0,2.05
-91,Pinnock,Ethan Pinnock,4.5,0.1,a,Coventry City,DEF,Defender,17,16.0,1362.0,44.0,0.0,0.0,2.0,0.0,9.78
+91,Pinnock,Ethan Pinnock,4.5,0.1,a,Coventry City,DEF,Defender,18,17.0,1452.0,45.0,0.0,0.0,2.0,0.0,10.0
 92,Ji-soo,Kim Ji-soo,4.4,0.0,a,Brentford,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+96,Damsgaard,Mikkel Damsgaard,5.2,0.4,a,Brentford,MID,Midfielder,18,16.0,958.0,40.0,0.0,1.0,6.0,3.0,7.69
 103,Dasilva,Josh Dasilva,4.8,0.0,a,Brentford,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-112,Van Hecke,Jan Paul van Hecke,5.1,19.3,a,Tottenham Hotspur,DEF,Defender,17,16.0,1395.0,84.0,2.0,0.0,7.0,8.0,16.47
+106,Thiago,Igor Thiago Nascimento Rodrigues,8.0,13.5,a,Brentford,FWD,Forward,18,15.0,1264.0,63.0,4.0,6.0,5.0,9.0,7.88
 120,Svoboda,Michael Svoboda,5.0,0.1,a,Brighton & Hove Albion,DEF,Defender,15,4.0,96.0,5.0,0.0,0.0,0.0,0.0,1.0
-122,Minteh,Yankuba Minteh,5.8,0.1,a,Brighton & Hove Albion,MID,Midfielder,17,6.0,95.0,11.0,1.0,0.0,0.0,0.0,1.9
-124,Groß,Pascal Groß,6.4,49.7,a,Brighton & Hove Albion,MID,Midfielder,17,17.0,1510.0,103.0,6.0,6.0,11.0,14.0,16.09
+122,Minteh,Yankuba Minteh,5.8,0.1,a,Brighton & Hove Albion,MID,Midfielder,18,7.0,108.0,12.0,1.0,0.0,0.0,0.0,2.07
+124,Groß,Pascal Groß,6.4,49.2,a,Brighton & Hove Albion,MID,Midfielder,18,18.0,1600.0,108.0,6.0,7.0,11.0,14.0,16.88
 128,Buonanotte,Facundo Buonanotte,5.0,0.0,u,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-136,Welbeck,Danny Welbeck,5.7,0.7,a,Chelsea,FWD,Forward,17,15.0,424.0,18.0,0.0,0.0,1.0,0.0,3.16
+134,Oriola,Nehemiah Oriola,4.2,0.2,a,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+136,Welbeck,Danny Welbeck,5.7,0.6,d,Chelsea,FWD,Forward,17,15.0,424.0,18.0,0.0,0.0,1.0,0.0,3.16
 143,Chalobah,Trevoh Chalobah,5.5,0.1,u,Chelsea,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144,Gusto,Malo Gusto,4.7,1.0,a,Chelsea,DEF,Defender,18,14.0,619.0,33.0,0.0,2.0,2.0,3.0,7.02
 157,Estêvão,Estêvão Almeida de Oliveira Gonçalves,6.3,0.9,a,Chelsea,MID,Midfielder,16,13.0,380.0,32.0,2.0,0.0,1.0,5.0,5.08
+165,João Pedro,João Pedro Junqueira de Jesus,7.8,39.1,a,Chelsea,FWD,Forward,18,9.0,624.0,70.0,9.0,3.0,2.0,12.0,8.97
 169,Mheuka,Shumaira Mheuka,4.5,0.4,a,Chelsea,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+173,Thomas,Bobby Thomas,3.9,5.7,a,Coventry City,DEF,Defender,18,16.0,1396.0,54.0,0.0,0.0,3.0,3.0,13.85
 177,Kesler-Hayden,Kaine Kesler-Hayden,3.9,0.0,a,Coventry City,DEF,Defender,11,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.26
 179,Latibeaudiere,Joel Latibeaudiere,3.9,0.0,a,Coventry City,DEF,Defender,11,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.26
-183,Rudoni,Jack Rudoni,5.0,3.3,a,Coventry City,MID,Midfielder,16,16.0,1215.0,73.0,4.0,3.0,3.0,7.0,14.6
-184,Grimes,Matt Grimes,4.7,0.1,a,Coventry City,MID,Midfielder,14,14.0,958.0,26.0,0.0,0.0,2.0,0.0,5.53
+184,Grimes,Matt Grimes,4.7,0.1,a,Coventry City,MID,Midfielder,18,15.0,1038.0,28.0,0.0,0.0,2.0,0.0,5.96
 187,Eccles,Josh Eccles,4.7,0.0,i,Coventry City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-188,Torp,Victor Torp,5.2,0.1,a,Coventry City,MID,Midfielder,17,13.0,701.0,35.0,0.0,1.0,1.0,3.0,6.73
+188,Torp,Victor Torp,5.2,0.1,a,Coventry City,MID,Midfielder,18,14.0,710.0,36.0,0.0,1.0,1.0,3.0,6.92
 191,Borges Rodrigues,Raphael Borges Rodrigues,4.5,0.0,u,Coventry City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-194,Thomas-Asante,Brandon Thomas-Asante,5.0,1.0,a,Coventry City,FWD,Forward,17,17.0,904.0,51.0,2.0,4.0,3.0,3.0,10.2
-195,Simms,Ellis Simms,4.7,0.5,a,Coventry City,FWD,Forward,13,5.0,143.0,11.0,1.0,0.0,0.0,1.0,2.34
+194,Thomas-Asante,Brandon Thomas-Asante,5.0,1.0,a,Coventry City,FWD,Forward,18,18.0,984.0,53.0,2.0,4.0,3.0,3.0,10.6
+195,Simms,Ellis Simms,4.7,0.5,a,Coventry City,FWD,Forward,18,6.0,167.0,12.0,1.0,0.0,0.0,1.0,2.55
 199,Benitez,Walter Benítez,4.4,0.1,a,Crystal Palace,GKP,Goalkeeper,11,5.0,450.0,13.0,0.0,0.0,1.0,0.0,2.95
-201,Muñoz,Daniel Muñoz Mejía,5.2,3.6,d,Nottingham Forest,DEF,Defender,17,16.0,1212.0,37.0,0.0,2.0,1.0,2.0,7.12
-209,Johnson,Brennan Johnson,5.7,0.1,a,Everton,MID,Midfielder,16,15.0,444.0,19.0,0.0,0.0,2.0,0.0,3.33
-212,Hughes,Will Hughes,4.2,4.5,a,Crystal Palace,MID,Midfielder,13,5.0,44.0,5.0,0.0,0.0,0.0,0.0,1.19
+209,Johnson,Brennan Johnson,5.7,0.1,a,Everton,MID,Midfielder,18,16.0,522.0,22.0,0.0,0.0,3.0,0.0,3.86
+212,Hughes,Will Hughes,4.1,4.9,a,Crystal Palace,MID,Midfielder,18,6.0,64.0,6.0,0.0,0.0,0.0,0.0,1.46
 216,Esse,Romain Esse,5.0,0.0,u,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 220,Cardines,Rio Cardines,4.5,0.0,u,Crystal Palace,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 227,Travers,Mark Travers,5.0,0.0,a,Everton,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 228,King,Tom King,4.4,0.0,a,Everton,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-230,Branthwaite,Jarrad Branthwaite,5.5,2.4,a,Everton,DEF,Defender,17,16.0,1429.0,67.0,0.0,1.0,4.0,3.0,12.18
 234,Patterson,Nathan Patterson,4.5,0.0,u,Everton,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-237,Ndiaye,Iliman Ndiaye,5.6,4.1,a,Manchester City,MID,Midfielder,17,17.0,1183.0,57.0,1.0,5.0,4.0,1.0,10.18
-243,Alcaraz,Carlos Alcaraz Durán,4.7,0.1,a,Everton,MID,Midfielder,17,9.0,64.0,7.0,0.0,0.0,0.0,0.0,1.49
-247,Hackney,Hayden Hackney,5.2,0.1,a,Everton,MID,Midfielder,17,16.0,609.0,28.0,0.0,1.0,1.0,0.0,5.38
+243,Alcaraz,Carlos Alcaraz Durán,4.7,0.1,a,Everton,MID,Midfielder,18,10.0,148.0,10.0,0.0,0.0,1.0,0.0,2.13
+247,Hackney,Hayden Hackney,5.2,0.1,a,Everton,MID,Midfielder,18,17.0,620.0,29.0,0.0,1.0,1.0,0.0,5.58
 253,Andersen,Joachim Andersen,5.0,0.1,a,Fulham,DEF,Defender,16,5.0,235.0,4.0,0.0,0.0,0.0,0.0,0.8
-257,Bassey,Calvin Bassey,4.5,0.9,a,Fulham,DEF,Defender,17,16.0,1440.0,44.0,0.0,1.0,3.0,1.0,9.78
-259,Diop,Issa Diop,3.8,8.1,a,Ipswich Town,DEF,Defender,17,17.0,1485.0,35.0,0.0,0.0,1.0,0.0,9.21
-267,Lukić,Saša Lukić,4.9,0.1,a,Ipswich Town,MID,Midfielder,17,12.0,964.0,29.0,0.0,1.0,1.0,0.0,5.92
+257,Bassey,Calvin Bassey,4.5,0.9,a,Fulham,DEF,Defender,18,17.0,1530.0,51.0,1.0,1.0,3.0,1.0,11.33
 275,Cartwright,Harvey Cartwright,4.0,0.0,u,Hull City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-279,Ajayi,Semi Ajayi,4.2,12.4,a,Hull City,DEF,Defender,17,17.0,1481.0,77.0,1.0,0.0,7.0,3.0,18.33
+279,Ajayi,Semi Ajayi,4.2,12.6,a,Hull City,DEF,Defender,18,18.0,1571.0,76.0,1.0,0.0,7.0,3.0,18.1
 280,Coyle,Lewie Coyle,4.0,0.5,d,Hull City,DEF,Defender,16,15.0,1027.0,41.0,0.0,0.0,5.0,0.0,10.25
-295,McBurnie,Oli McBurnie,5.5,1.9,i,Hull City,FWD,Forward,15,14.0,1204.0,73.0,7.0,4.0,5.0,12.0,13.27
+295,McBurnie,Oli McBurnie,5.4,1.7,i,Hull City,FWD,Forward,15,14.0,1204.0,73.0,7.0,4.0,5.0,12.0,13.52
 296,Akintola,David Akintola,5.0,0.0,u,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 297,Gyabi,Darko Gyabi,4.4,0.0,d,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-300,Walton,Christian Walton,4.4,0.5,a,Ipswich Town,GKP,Goalkeeper,17,13.0,1170.0,29.0,0.0,0.0,1.0,1.0,6.59
+300,Walton,Christian Walton,4.4,0.5,a,Ipswich Town,GKP,Goalkeeper,18,14.0,1260.0,32.0,0.0,0.0,1.0,1.0,7.27
+301,Palmer,Alex Palmer,3.8,3.3,a,Ipswich Town,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 303,Kipré,Cédric Kipré,3.8,0.7,a,Ipswich Town,DEF,Defender,15,2.0,47.0,1.0,0.0,0.0,0.0,0.0,0.26
-310,Matusiwa,Azor Matusiwa,4.9,0.0,a,Ipswich Town,MID,Midfielder,17,8.0,288.0,14.0,0.0,1.0,1.0,0.0,2.86
+305,Davis,Leif Davis,3.8,4.6,a,Ipswich Town,DEF,Defender,18,18.0,1537.0,47.0,3.0,2.0,1.0,1.0,12.37
+310,Matusiwa,Azor Matusiwa,4.9,0.0,a,Ipswich Town,MID,Midfielder,18,9.0,378.0,16.0,0.0,1.0,1.0,0.0,3.27
 314,Ogbene,Chiedozie Ogbene,4.9,0.0,u,Ipswich Town,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 319,Szmodics,Sam Szmodics,5.0,0.0,u,Ipswich Town,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 326,Perri,Lucas Estella Perri,4.5,0.2,u,Leeds United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-332,Justin,James Justin,4.6,3.2,a,Leeds United,DEF,Defender,17,17.0,1422.0,75.0,1.0,0.0,7.0,5.0,16.3
-334,Muharemović,Tarik Muharemović,5.5,16.2,a,Leeds United,DEF,Defender,17,17.0,1530.0,86.0,0.0,2.0,7.0,3.0,15.64
+331,Gudmundsson,Gabriel Gudmundsson,4.5,0.2,a,Leeds United,DEF,Defender,18,14.0,1067.0,57.0,0.0,2.0,6.0,4.0,12.67
+332,Justin,James Justin,4.6,3.8,a,Leeds United,DEF,Defender,18,18.0,1488.0,87.0,2.0,0.0,8.0,5.0,18.91
 344,Gruev,Ilia Gruev,5.0,0.0,a,Leeds United,MID,Midfielder,17,3.0,72.0,2.0,0.0,0.0,0.0,0.0,0.4
-350,A.Becker,Alisson Becker,5.5,4.8,a,Liverpool,GKP,Goalkeeper,17,17.0,1530.0,68.0,0.0,0.0,6.0,5.0,12.36
 353,Pecsi,Armin Pecsi,4.0,0.0,u,Liverpool,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 354,Jaros,Vitezslav Jaros,4.0,0.0,i,Liverpool,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-364,Tsimikas,Kostas Tsimikas,4.8,0.1,a,Liverpool,DEF,Defender,17,6.0,144.0,7.0,0.0,0.0,0.0,0.0,1.46
+364,Tsimikas,Kostas Tsimikas,4.8,0.1,a,Liverpool,DEF,Defender,18,7.0,212.0,8.0,0.0,0.0,0.0,0.0,1.67
 365,Ramsay,Calvin Ramsay,4.0,0.1,u,Liverpool,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-377,Munoz,Victor Munoz,6.4,0.6,a,Liverpool,MID,Midfielder,17,16.0,818.0,46.0,3.0,2.0,2.0,2.0,7.19
-379,Isak,Alexander Isak,9.1,19.1,a,Liverpool,FWD,Forward,17,16.0,1319.0,78.0,7.0,1.0,7.0,16.0,8.57
+367,Gakpo,Cody Gakpo,7.0,5.1,d,Liverpool,MID,Midfielder,16,10.0,778.0,58.0,3.0,3.0,5.0,8.0,8.29
+368,Szoboszlai,Dominik Szoboszlai,6.9,17.5,a,Liverpool,MID,Midfielder,18,16.0,1278.0,78.0,3.0,4.0,6.0,10.0,11.3
 380,Ekitiké,Hugo Ekitiké,7.4,0.1,i,Liverpool,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-388,Guéhi,Marc Guéhi,5.8,10.9,a,Manchester City,DEF,Defender,17,16.0,1350.0,57.0,1.0,1.0,4.0,5.0,9.83
-389,Matheus N.,Matheus Nunes,5.9,0.9,a,Manchester City,DEF,Defender,16,11.0,790.0,35.0,0.0,0.0,3.0,2.0,5.93
-391,Gvardiol,Joško Gvardiol,5.5,17.7,a,Manchester City,DEF,Defender,17,17.0,1186.0,71.0,1.0,8.0,3.0,6.0,12.91
+384,Donnarumma,Gianluigi Donnarumma,5.3,5.7,a,Manchester City,GKP,Goalkeeper,17,17.0,1530.0,52.0,0.0,0.0,4.0,1.0,9.81
+388,Guéhi,Marc Guéhi,5.8,10.9,a,Manchester City,DEF,Defender,18,17.0,1440.0,67.0,1.0,1.0,5.0,7.0,11.55
+389,Matheus N.,Matheus Nunes,5.9,0.9,a,Manchester City,DEF,Defender,18,12.0,853.0,41.0,0.0,0.0,4.0,2.0,6.95
 395,Lewis,Rico Lewis,4.2,0.2,a,Manchester City,DEF,Defender,11,2.0,101.0,2.0,0.0,0.0,0.0,0.0,0.48
 403,Sávio,Sávio Moreira de Oliveira,6.4,0.2,i,Tottenham Hotspur,MID,Midfielder,11,5.0,355.0,11.0,0.0,0.0,2.0,0.0,1.72
-422,Mazraoui,Noussair Mazraoui,4.3,0.4,a,Manchester United,DEF,Defender,17,9.0,436.0,18.0,0.0,1.0,1.0,2.0,4.19
-427,Mbeumo,Bryan Mbeumo,7.5,10.8,a,Manchester United,MID,Midfielder,17,17.0,1324.0,65.0,5.0,2.0,1.0,5.0,8.67
-431,Amad,Amad Diallo,5.6,0.3,a,Manchester United,MID,Midfielder,15,8.0,474.0,13.0,0.0,0.0,0.0,0.0,2.32
-440,Zirkzee,Joshua Zirkzee,5.3,0.4,a,Manchester United,FWD,Forward,17,13.0,348.0,19.0,1.0,0.0,0.0,1.0,3.58
+412,Lammens,Senne Lammens,4.7,5.8,a,Manchester United,GKP,Goalkeeper,18,18.0,1620.0,44.0,0.0,0.0,2.0,0.0,9.36
+418,Maguire,Harry Maguire,4.5,3.9,a,Manchester United,DEF,Defender,18,17.0,1449.0,40.0,0.0,2.0,2.0,2.0,8.89
+422,Mazraoui,Noussair Mazraoui,4.3,0.4,a,Manchester United,DEF,Defender,18,10.0,526.0,24.0,0.0,1.0,2.0,2.0,5.58
+429,Rashford,Marcus Rashford,6.9,3.5,a,Manchester United,MID,Midfielder,18,10.0,664.0,44.0,2.0,3.0,3.0,6.0,6.38
+431,Amad,Amad Diallo,5.6,0.3,a,Manchester United,MID,Midfielder,18,9.0,498.0,13.0,0.0,0.0,0.0,0.0,2.32
+440,Zirkzee,Joshua Zirkzee,5.2,0.4,a,Manchester United,FWD,Forward,18,14.0,349.0,20.0,1.0,0.0,0.0,1.0,3.85
 441,Obi,Chido Obi,4.5,0.5,u,Manchester United,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-448,Burn,Dan Burn,4.8,0.8,a,Newcastle United,DEF,Defender,17,12.0,867.0,39.0,0.0,0.0,3.0,0.0,8.13
 450,Livramento,Tino Livramento,4.8,0.0,i,Newcastle United,DEF,Defender,14,6.0,183.0,14.0,0.0,1.0,1.0,1.0,2.92
-452,Bruno G.,Bruno Guimarães Rodriguez Moura,6.7,1.7,a,Arsenal,MID,Midfielder,16,14.0,856.0,48.0,3.0,0.0,4.0,6.0,7.16
-453,Barnes,Harvey Barnes,6.7,27.3,a,Newcastle United,MID,Midfielder,17,17.0,1495.0,100.0,8.0,4.0,4.0,11.0,14.93
+452,Bruno G.,Bruno Guimarães Rodriguez Moura,6.7,1.7,a,Arsenal,MID,Midfielder,18,15.0,946.0,52.0,3.0,0.0,4.0,6.0,7.76
 462,Steur,Sean Steur,4.6,0.0,a,Newcastle United,MID,Midfielder,11,9.0,372.0,14.0,0.0,0.0,2.0,0.0,3.04
+464,Wissa,Yoane Wissa,5.7,5.4,a,Newcastle United,FWD,Forward,16,15.0,776.0,25.0,1.0,1.0,2.0,2.0,4.39
 466,Neave,Sean Neave,4.5,0.3,u,Newcastle United,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-471,Milenković,Nikola Milenković,5.4,0.7,a,Nottingham Forest,DEF,Defender,17,10.0,834.0,22.0,0.0,1.0,1.0,0.0,4.07
-478,Netz,Luca Netz,4.4,0.0,a,Nottingham Forest,DEF,Defender,17,9.0,270.0,9.0,0.0,0.0,0.0,0.0,2.05
+471,Milenković,Nikola Milenković,5.4,0.7,d,Nottingham Forest,DEF,Defender,18,11.0,924.0,24.0,0.0,1.0,1.0,0.0,4.44
+478,Netz,Luca Netz,4.4,0.0,a,Nottingham Forest,DEF,Defender,18,10.0,350.0,10.0,0.0,0.0,0.0,0.0,2.27
+480,Gibbs-White,Morgan Gibbs-White,7.9,12.9,a,Nottingham Forest,MID,Midfielder,18,17.0,1530.0,80.0,4.0,4.0,2.0,12.0,10.13
 485,Bakwa,Dilane Bakwa,5.5,0.0,u,Nottingham Forest,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-490,Wood,Chris Wood,5.6,0.6,i,Nottingham Forest,FWD,Forward,15,13.0,204.0,13.0,0.0,0.0,0.0,0.0,2.32
-499,Pedro Porro,Pedro Porro Sauceda,5.3,5.1,a,Tottenham Hotspur,DEF,Defender,17,12.0,825.0,36.0,0.0,1.0,4.0,3.0,6.79
+495,Austin,Brandon Austin,4.0,0.8,i,Tottenham Hotspur,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+498,Senesi,Marcos Senesi Barón,5.6,2.5,a,Tottenham Hotspur,DEF,Defender,18,6.0,369.0,15.0,0.0,0.0,1.0,0.0,2.68
 506,Udogie,Destiny Udogie,4.4,0.3,a,Tottenham Hotspur,DEF,Defender,17,11.0,451.0,29.0,0.0,0.0,3.0,0.0,6.59
-514,Tel,Mathys Tel,5.6,0.2,a,Tottenham Hotspur,MID,Midfielder,17,11.0,581.0,27.0,1.0,0.0,3.0,3.0,4.82
+514,Tel,Mathys Tel,5.6,0.2,a,Tottenham Hotspur,MID,Midfielder,18,12.0,653.0,33.0,1.0,1.0,3.0,4.0,5.89
 518,P.M.Sarr,Pape Matar Sarr,4.9,0.0,u,Tottenham Hotspur,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-526,Solanke,Dominic Solanke-Mitchell,5.8,1.0,a,Tottenham Hotspur,FWD,Forward,17,16.0,998.0,39.0,2.0,1.0,5.0,2.0,6.72
+526,Solanke,Dominic Solanke-Mitchell,5.8,1.0,a,Tottenham Hotspur,FWD,Forward,18,17.0,1016.0,40.0,2.0,1.0,5.0,2.0,6.9
 527,Richarlison,Richarlison de Andrade,5.9,0.5,u,Tottenham Hotspur,FWD,Forward,11,1.0,67.0,2.0,0.0,0.0,0.0,0.0,0.34
 530,Patterson,Anthony Patterson,4.0,0.1,u,Sunderland,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-536,Reinildo,Reinildo Mandava,4.4,0.2,a,Sunderland,DEF,Defender,17,16.0,1422.0,48.0,0.0,0.0,6.0,0.0,10.91
-539,O'Nien,Luke O'Nien,3.9,3.2,a,Sunderland,DEF,Defender,17,12.0,997.0,59.0,1.0,2.0,5.0,2.0,15.13
+536,Reinildo,Reinildo Mandava,4.4,0.2,a,Sunderland,DEF,Defender,18,17.0,1512.0,49.0,0.0,0.0,6.0,0.0,11.14
 541,Meunier,Thomas Meunier,4.4,0.2,d,Sunderland,DEF,Defender,16,11.0,724.0,25.0,0.0,1.0,3.0,0.0,5.68
 548,Rigg,Chris Rigg,4.7,0.0,d,Sunderland,MID,Midfielder,15,10.0,520.0,18.0,0.0,0.0,2.0,0.0,3.83
-550,Jocelin.T,Djiamgone Jocelin Ta Bi,4.9,0.0,a,Sunderland,MID,Midfielder,16,3.0,38.0,3.0,0.0,0.0,0.0,0.0,0.61
-552,Brobbey,Brian Brobbey,5.6,3.1,i,Sunderland,FWD,Forward,15,9.0,664.0,33.0,3.0,1.0,3.0,3.0,5.89
+550,Jocelin.T,Djiamgone Jocelin Ta Bi,4.9,0.0,a,Sunderland,MID,Midfielder,18,4.0,108.0,4.0,0.0,0.0,0.0,0.0,0.82
+552,Brobbey,Brian Brobbey,5.6,3.0,i,Sunderland,FWD,Forward,15,9.0,664.0,33.0,3.0,1.0,3.0,3.0,5.89
 561,Anselmino,Aaron Anselmino,4.5,0.0,i,Chelsea,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-562,Maeda,Daizen Maeda,5.1,0.1,a,Ipswich Town,MID,Midfielder,17,14.0,676.0,26.0,1.0,0.0,0.0,0.0,5.1
-585,Herrington,Lucas Herrington,3.9,0.5,a,Hull City,DEF,Defender,16,11.0,500.0,16.0,0.0,0.0,0.0,0.0,4.1
-586,Mendy,Nobel Mendy,4.1,4.3,d,Hull City,DEF,Defender,17,14.0,1112.0,65.0,1.0,1.0,5.0,1.0,15.85
-587,Rulli,Gerónimo Rulli,4.9,0.0,a,Manchester City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-592,Ouattara,Abdoul Ouattara,4.0,1.0,a,Ipswich Town,DEF,Defender,17,17.0,1167.0,46.0,1.0,3.0,1.0,5.0,11.5
-593,Dedić,Amar Dedic,4.3,0.7,a,Newcastle United,DEF,Defender,17,13.0,811.0,31.0,0.0,2.0,2.0,4.0,7.21
+562,Maeda,Daizen Maeda,5.1,0.1,a,Ipswich Town,MID,Midfielder,18,15.0,731.0,27.0,1.0,0.0,0.0,0.0,5.29
+581,Diomande,Ousmane Diomande,5.3,0.4,d,Nottingham Forest,DEF,Defender,17,10.0,793.0,26.0,0.0,0.0,1.0,0.0,4.91
+583,Chavarria,Pep Chavarría,4.9,0.3,a,Chelsea,DEF,Defender,18,16.0,1076.0,31.0,0.0,1.0,2.0,0.0,6.33
+585,Herrington,Lucas Herrington,3.9,0.5,a,Hull City,DEF,Defender,18,12.0,521.0,16.0,0.0,0.0,0.0,0.0,4.1
+587,Rulli,Gerónimo Rulli,4.9,0.1,a,Manchester City,GKP,Goalkeeper,18,1.0,90.0,10.0,0.0,0.0,1.0,3.0,2.04
+592,Ouattara,Abdoul Ouattara,4.0,1.0,a,Ipswich Town,DEF,Defender,18,18.0,1257.0,48.0,1.0,3.0,1.0,5.0,12.0
 594,David,Promise David,5.9,0.2,a,Brighton & Hove Albion,FWD,Forward,11,2.0,23.0,1.0,0.0,0.0,0.0,0.0,0.17
-598,Elvedi,Nico Elvedi,4.5,0.9,a,Leeds United,DEF,Defender,17,15.0,1298.0,61.0,0.0,1.0,5.0,1.0,13.56
-601,Williams-Barnett,Luca Williams-Barnett,4.4,0.5,a,Tottenham Hotspur,MID,Midfielder,17,8.0,413.0,25.0,1.0,1.0,2.0,3.0,5.68
+601,Williams-Barnett,Luca Williams-Barnett,4.4,0.5,a,Tottenham Hotspur,MID,Midfielder,18,9.0,430.0,26.0,1.0,1.0,2.0,3.0,5.91
 602,Humphreys,Cameron Humphreys,4.5,0.0,u,Ipswich Town,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 610,De Fougerolles,Luc De Fougerolles,4.0,0.0,u,Fulham,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 615,Di Gregorio,Michele Di Gregorio,4.5,0.0,a,AFC Bournemouth,GKP,Goalkeeper,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-616,Bouaddi,Ayyoub Bouaddi,5.5,0.3,a,Manchester City,MID,Midfielder,16,12.0,653.0,22.0,0.0,1.0,1.0,1.0,4.0
+616,Bouaddi,Ayyoub Bouaddi,5.5,0.3,a,Manchester City,MID,Midfielder,17,13.0,743.0,25.0,0.0,1.0,2.0,1.0,4.55
 624,Cozier-Duberry,Amario Cozier-Duberry,5.0,0.0,u,Brighton & Hove Albion,MID,Midfielder,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 625,Cairns,Alex Cairns,3.9,0.2,a,Leeds United,GKP,Goalkeeper,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-627,Barcola,Bradley Barcola,8.0,2.2,d,Liverpool,MID,Midfielder,14,13.0,897.0,42.0,1.0,5.0,5.0,1.0,5.25
-633,Ahanor,Honest Ahanor,4.5,0.0,i,Crystal Palace,DEF,Defender,9,3.0,160.0,3.0,0.0,0.0,0.0,0.0,0.67
 636,Ángel,Manuel Ángel Morán Ibáñez,5.0,0.0,a,Fulham,MID,Midfielder,15,4.0,99.0,3.0,0.0,0.0,0.0,0.0,0.6
 637,Vaz,Robinio Vaz,5.0,0.1,a,Hull City,FWD,Forward,9,5.0,50.0,5.0,0.0,0.0,0.0,0.0,1.0
-645,Mouzakitis,Christos Mouzakitis,5.0,0.0,a,Hull City,MID,Midfielder,15,3.0,21.0,3.0,0.0,0.0,0.0,0.0,0.6
-650,Affengruber,David Affengruber,4.3,0.3,a,Fulham,DEF,Defender,15,14.0,1251.0,46.0,0.0,0.0,3.0,0.0,10.7
+644,Timber,Quinten Timber,4.8,0.0,d,Crystal Palace,MID,Midfielder,12,10.0,598.0,26.0,0.0,2.0,1.0,0.0,5.42
+645,Mouzakitis,Christos Mouzakitis,5.0,0.0,a,Hull City,MID,Midfielder,16,4.0,35.0,4.0,0.0,0.0,0.0,0.0,0.8
 651,J.Angulo,Juan Angulo,4.4,0.6,a,Sunderland,FWD,Forward,14,2.0,10.0,2.0,0.0,0.0,0.0,0.0,0.45
 653,Samba,Floyd Samba,4.4,0.0,a,Manchester City,MID,Midfielder,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 23,Fábio Vieira,Fábio Ferreira Vieira,5.5,0.0,u,Arsenal,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 38,A.García,Andrés García,4.0,0.8,u,Aston Villa,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 56,Abraham,Tammy Abraham,5.5,0.2,a,Aston Villa,FWD,Forward,11,4.0,71.0,4.0,0.0,0.0,0.0,0.0,0.73
 58,Forster,Fraser Forster,3.9,2.8,a,AFC Bournemouth,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-66,Soler,Julio Soler Barreto,4.0,0.2,a,AFC Bournemouth,DEF,Defender,17,2.0,15.0,2.0,0.0,0.0,0.0,0.0,0.5
-73,Adams,Tyler Adams,5.0,0.3,a,AFC Bournemouth,MID,Midfielder,17,17.0,1307.0,51.0,0.0,0.0,5.0,2.0,10.2
-86,Lewis-Potter,Keane Lewis-Potter,5.7,4.8,a,Brentford,MID,Midfielder,17,17.0,1288.0,76.0,5.0,1.0,7.0,9.0,13.33
-113,F.Kadıoğlu,Ferdi Kadıoğlu,4.3,1.4,a,Brighton & Hove Albion,DEF,Defender,17,14.0,1005.0,61.0,0.0,0.0,8.0,3.0,14.19
+66,Soler,Julio Soler Barreto,4.0,0.2,a,AFC Bournemouth,DEF,Defender,18,3.0,105.0,10.0,0.0,0.0,1.0,2.0,2.5
+73,Adams,Tyler Adams,5.0,0.3,a,AFC Bournemouth,MID,Midfielder,18,18.0,1397.0,56.0,0.0,0.0,6.0,2.0,11.2
+127,Gomez,Diego Gómez Amarilla,5.1,7.5,a,Brighton & Hove Albion,MID,Midfielder,18,18.0,1490.0,94.0,4.0,5.0,12.0,5.0,18.43
 142,James,Reece James,5.2,2.8,i,Chelsea,DEF,Defender,11,4.0,292.0,3.0,0.0,0.0,0.0,0.0,0.58
-176,Dasilva,Jay Dasilva,4.0,1.0,a,Coventry City,DEF,Defender,17,14.0,1109.0,33.0,1.0,1.0,1.0,3.0,8.25
-203,Canvot,Jaydee Canvot,4.7,0.1,a,Crystal Palace,DEF,Defender,17,13.0,1093.0,25.0,0.0,0.0,1.0,0.0,5.32
+176,Dasilva,Jay Dasilva,3.9,1.0,a,Coventry City,DEF,Defender,17,14.0,1109.0,33.0,1.0,1.0,1.0,3.0,8.46
+203,Canvot,Jaydee Canvot,4.7,0.1,a,Crystal Palace,DEF,Defender,18,14.0,1183.0,28.0,0.0,0.0,1.0,0.0,5.96
 206,Chadi Riad,Chadi Riad Dnanou,4.3,0.0,i,Crystal Palace,DEF,Defender,11,1.0,72.0,1.0,0.0,0.0,0.0,0.0,0.23
-210,Wharton,Adam Wharton,5.2,0.5,a,Crystal Palace,MID,Midfielder,17,17.0,1510.0,51.0,1.0,1.0,1.0,3.0,9.81
-214,Kamada,Daichi Kamada,5.0,0.4,a,Crystal Palace,MID,Midfielder,17,17.0,1488.0,59.0,1.0,4.0,1.0,3.0,11.8
+210,Wharton,Adam Wharton,5.2,0.5,a,Crystal Palace,MID,Midfielder,18,18.0,1580.0,54.0,1.0,1.0,2.0,3.0,10.38
 221,Drakes-Thomas,Joél Drakes-Thomas,4.3,0.1,a,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-232,O'Brien,Jake O'Brien,4.8,0.3,a,Everton,DEF,Defender,17,11.0,576.0,30.0,1.0,0.0,1.0,1.0,6.25
+232,O'Brien,Jake O'Brien,4.8,0.3,a,Everton,DEF,Defender,18,12.0,666.0,36.0,1.0,0.0,2.0,1.0,7.5
+362,Jacquet,Jeremy Jacquet,5.4,11.4,a,Liverpool,DEF,Defender,18,18.0,1582.0,73.0,0.0,0.0,6.0,3.0,13.52
 382,Danns,Jayden Danns,4.5,0.2,a,Liverpool,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 402,Rodrigo,Rodrigo 'Rodri' Hernandez Cascante,6.5,0.0,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 425,Fredricson,Tyler Fredricson,4.0,0.0,u,Manchester United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 451,A.Murphy,Alex Murphy,4.0,0.0,u,Newcastle United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 463,Woltemade,Nick Woltemade,5.9,0.4,u,Newcastle United,FWD,Forward,11,1.0,19.0,4.0,0.0,1.0,0.0,0.0,0.68
 510,Rowswell,James Rowswell,3.9,0.1,a,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+529,Roefs,Robin Roefs,4.8,2.2,a,Sunderland,GKP,Goalkeeper,18,18.0,1620.0,70.0,0.0,0.0,6.0,9.0,14.58
 608,Jebbison,Daniel Jebbison,4.9,0.1,a,AFC Bournemouth,FWD,Forward,11,3.0,31.0,3.0,0.0,0.0,0.0,0.0,0.61
+613,Ahoka,Jules Ahoka,4.4,0.5,a,Sunderland,MID,Midfielder,17,10.0,831.0,33.0,0.0,0.0,4.0,0.0,7.5
 618,Goretzka,Leon Goretzka,5.9,0.0,i,Aston Villa,MID,Midfielder,14,9.0,304.0,17.0,1.0,0.0,1.0,0.0,2.88
 121,Mitoma,Mitoma Kaoru,5.9,0.0,i,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+242,George,Tyrique George,5.4,0.3,a,Everton,MID,Midfielder,18,18.0,957.0,41.0,1.0,1.0,4.0,3.0,7.59
 311,Burns,Wes Burns,5.0,0.0,u,Ipswich Town,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+339,Longstaff,Sean Longstaff,4.8,0.4,a,Leeds United,MID,Midfielder,18,14.0,762.0,48.0,2.0,3.0,6.0,5.0,10.0
 421,Heaven,Ayden Heaven,4.2,0.2,a,Manchester United,DEF,Defender,17,9.0,352.0,6.0,0.0,0.0,0.0,0.0,1.43
 648,Bahoya,Jean-Mattéo Bahoya,4.7,0.0,a,Leeds United,MID,Midfielder,14,4.0,12.0,4.0,0.0,0.0,0.0,0.0,0.85
-154,Palmer,Cole Palmer,9.5,16.9,a,Chelsea,MID,Midfielder,17,17.0,1438.0,72.0,4.0,6.0,3.0,4.0,7.58
-265,Berge,Sander Berge,4.8,0.2,a,Fulham,MID,Midfielder,17,17.0,1366.0,43.0,0.0,1.0,3.0,0.0,8.96
+265,Berge,Sander Berge,4.8,0.2,a,Fulham,MID,Midfielder,18,18.0,1456.0,45.0,0.0,1.0,3.0,0.0,9.38
 660,Fredrick,Benjamin Fredrick,4.0,0.0,a,Brentford,DEF,Defender,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 662,Nicoll-Jazuli,Mahdi Nicoll-Jazuli,4.5,0.0,a,Chelsea,MID,Midfielder,7,1.0,3.0,1.0,0.0,0.0,0.0,0.0,0.22
 672,Cissé,Modou Kéba Cissé,4.5,0.0,a,Aston Villa,DEF,Defender,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -176,173 +180,167 @@
 675,Proctor,Tom Proctor,4.5,0.0,a,Sunderland,MID,Midfielder,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 679,McDonnell,Grady McDonnell,4.5,0.0,a,Nottingham Forest,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 686,Benetton,Lucca Benetton,4.0,0.0,a,Crystal Palace,GKP,Goalkeeper,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-14,Eze,Eberechi Eze,6.2,1.1,a,Arsenal,MID,Midfielder,17,14.0,554.0,36.0,2.0,1.0,1.0,4.0,5.81
-15,Ødegaard,Martin Ødegaard,6.8,21.0,a,Arsenal,MID,Midfielder,17,17.0,1383.0,83.0,5.0,2.0,7.0,13.0,12.21
+693,Ezenwata,Chizaram Ezenwata,4.5,0.0,a,Chelsea,FWD,Forward,1,1.0,79.0,2.0,0.0,0.0,1.0,0.0,0.44
+694,Kindon,Ben Kindon,4.0,0.0,a,Sunderland,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+695,Scott,Felix Scott,4.5,0.0,a,Sunderland,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,Eze,Eberechi Eze,6.2,1.1,a,Arsenal,MID,Midfielder,18,15.0,560.0,37.0,2.0,1.0,1.0,4.0,5.97
 18,Martinelli,Gabriel Martinelli Silva,6.3,0.1,u,Arsenal,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-20,Dowman,Max Dowman,5.2,0.1,a,Arsenal,MID,Midfielder,17,6.0,123.0,5.0,0.0,0.0,0.0,0.0,0.96
-32,Cash,Matty Cash,4.3,2.9,a,Aston Villa,DEF,Defender,17,14.0,988.0,35.0,0.0,1.0,4.0,0.0,8.14
-36,Maatsen,Ian Maatsen,4.4,0.6,a,Aston Villa,DEF,Defender,17,14.0,1235.0,43.0,0.0,0.0,5.0,1.0,9.77
+20,Dowman,Max Dowman,5.2,0.1,a,Arsenal,MID,Midfielder,18,7.0,136.0,6.0,0.0,0.0,0.0,0.0,1.15
+32,Cash,Matty Cash,4.3,2.9,a,Aston Villa,DEF,Defender,18,15.0,1078.0,35.0,0.0,1.0,4.0,0.0,8.14
 51,George Hemmings,George Hemmings,4.2,0.7,a,Aston Villa,MID,Midfielder,17,7.0,317.0,11.0,0.0,0.0,1.0,0.0,2.62
-52,Alysson,Alysson Edward Franco da Rocha dos Santos,5.1,4.5,d,Aston Villa,MID,Midfielder,16,15.0,663.0,73.0,8.0,2.0,2.0,9.0,14.31
-57,Petrović,Đorđe Petrović,4.5,3.9,a,AFC Bournemouth,GKP,Goalkeeper,17,17.0,1530.0,52.0,0.0,0.0,5.0,0.0,11.56
+52,Alysson,Alysson Edward Franco da Rocha dos Santos,5.1,4.2,a,Aston Villa,MID,Midfielder,18,16.0,692.0,74.0,8.0,2.0,2.0,9.0,14.51
+57,Petrović,Đorđe Petrović,4.5,3.9,a,AFC Bournemouth,GKP,Goalkeeper,18,18.0,1620.0,58.0,0.0,0.0,6.0,0.0,12.89
+61,Truffert,Adrien Truffert,5.4,2.6,a,AFC Bournemouth,DEF,Defender,17,17.0,1513.0,49.0,0.0,1.0,5.0,3.0,9.07
 64,Smith,Adam Smith,4.5,0.3,a,AFC Bournemouth,DEF,Defender,17,17.0,1382.0,47.0,0.0,0.0,6.0,0.0,10.44
-69,Scott,Alex Scott,5.9,2.0,a,AFC Bournemouth,MID,Midfielder,17,12.0,852.0,43.0,1.0,3.0,2.0,5.0,7.29
-72,Gannon-Doak,Ben Gannon-Doak,4.7,0.0,a,AFC Bournemouth,MID,Midfielder,15,10.0,105.0,10.0,0.0,0.0,0.0,0.0,2.13
-81,Rodríguez,Álvaro Rodríguez,6.0,0.2,a,AFC Bournemouth,FWD,Forward,17,9.0,78.0,9.0,0.0,0.0,0.0,0.0,1.5
+69,Scott,Alex Scott,5.9,2.0,a,AFC Bournemouth,MID,Midfielder,18,13.0,880.0,44.0,1.0,3.0,2.0,5.0,7.46
+75,Christie,Ryan Christie,5.0,0.0,s,AFC Bournemouth,MID,Midfielder,18,16.0,684.0,31.0,0.0,1.0,5.0,1.0,6.2
+81,Rodríguez,Álvaro Rodríguez,6.0,0.2,a,AFC Bournemouth,FWD,Forward,18,10.0,91.0,13.0,0.0,1.0,0.0,0.0,2.17
 83,Valdimarsson,Hákon Rafn Valdimarsson,4.4,0.2,a,Brentford,GKP,Goalkeeper,16,1.0,57.0,0.0,0.0,0.0,0.0,0.0,0.0
-95,O.Dango,Dango Ouattara,6.4,6.5,a,Brentford,MID,Midfielder,17,17.0,951.0,69.0,3.0,5.0,5.0,8.0,10.78
-96,Damsgaard,Mikkel Damsgaard,5.2,0.3,a,Brentford,MID,Midfielder,17,15.0,874.0,38.0,0.0,1.0,6.0,3.0,7.31
-98,Janelt,Vitaly Janelt,5.0,1.3,a,Brentford,MID,Midfielder,17,16.0,1420.0,62.0,3.0,0.0,7.0,5.0,12.4
-109,Verbruggen,Bart Verbruggen,5.0,29.2,a,Brighton & Hove Albion,GKP,Goalkeeper,17,17.0,1530.0,97.0,0.0,0.0,11.0,12.0,19.4
+98,Janelt,Vitaly Janelt,5.0,1.3,a,Brentford,MID,Midfielder,18,17.0,1510.0,66.0,3.0,0.0,7.0,5.0,13.2
+112,Van Hecke,Jan Paul van Hecke,5.1,18.6,a,Tottenham Hotspur,DEF,Defender,18,17.0,1485.0,86.0,2.0,0.0,7.0,8.0,16.86
 114,Boscagli,Olivier Boscagli,4.5,0.7,a,Brighton & Hove Albion,DEF,Defender,17,15.0,1125.0,71.0,0.0,3.0,10.0,2.0,15.78
-115,De Cuyper,Maxim De Cuyper,5.8,56.2,a,Brighton & Hove Albion,DEF,Defender,17,17.0,1394.0,115.0,2.0,7.0,11.0,12.0,19.83
 116,Dunk,Lewis Dunk,4.4,0.8,i,Brighton & Hove Albion,DEF,Defender,11,10.0,839.0,42.0,1.0,0.0,5.0,1.0,9.55
 117,Coppola,Diego Coppola,4.5,0.0,a,Brighton & Hove Albion,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-130,Wieffer,Mats Wieffer,4.8,0.1,a,Brighton & Hove Albion,DEF,Defender,17,7.0,358.0,12.0,0.0,0.0,1.0,1.0,2.5
+130,Wieffer,Mats Wieffer,4.8,0.1,a,Brighton & Hove Albion,DEF,Defender,18,8.0,380.0,12.0,0.0,0.0,1.0,1.0,2.5
 133,Watson,Tom Watson,5.0,0.0,u,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-134,Oriola,Nehemiah Oriola,4.3,0.2,a,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-138,Kostoulas,Charalampos Kostoulas,5.4,5.3,a,Brighton & Hove Albion,FWD,Forward,17,17.0,1064.0,72.0,5.0,5.0,8.0,10.0,13.33
 139,Ferguson,Evan Ferguson,4.9,0.0,i,Brighton & Hove Albion,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 145,Fofana,Wesley Fofana,5.0,0.2,a,Chelsea,DEF,Defender,17,9.0,652.0,22.0,0.0,1.0,1.0,2.0,4.4
 148,Hato,Jorrel Hato,4.4,0.4,i,Chelsea,DEF,Defender,11,6.0,412.0,25.0,0.0,3.0,2.0,2.0,5.68
-149,Colwill,Levi Samuels Colwill,4.8,0.8,a,Chelsea,DEF,Defender,16,15.0,1230.0,38.0,2.0,0.0,3.0,0.0,7.92
-155,Enzo,Enzo Fernández,6.8,4.0,a,Manchester City,MID,Midfielder,17,16.0,1067.0,56.0,3.0,1.0,6.0,3.0,8.24
-159,Caicedo,Moisés Caicedo Corozo,5.3,1.3,a,Chelsea,MID,Midfielder,17,13.0,970.0,46.0,1.0,1.0,4.0,3.0,8.68
-161,Lavia,Roméo Lavia,5.0,0.2,a,Chelsea,MID,Midfielder,17,15.0,968.0,39.0,1.0,1.0,2.0,0.0,7.8
-162,Andrey Santos,Andrey Nascimento dos Santos,4.6,0.4,a,Manchester United,MID,Midfielder,17,12.0,582.0,19.0,0.0,0.0,0.0,0.0,4.13
+149,Colwill,Levi Samuels Colwill,4.8,0.9,a,Chelsea,DEF,Defender,18,16.0,1320.0,44.0,2.0,0.0,4.0,0.0,9.17
+161,Lavia,Roméo Lavia,5.0,0.2,a,Chelsea,MID,Midfielder,18,16.0,1058.0,45.0,1.0,2.0,3.0,0.0,9.0
+167,Delap,Liam Delap,5.3,2.7,a,Nottingham Forest,FWD,Forward,18,16.0,1240.0,63.0,6.0,2.0,2.0,10.0,11.89
 170,Emegha,Emmanuel Emegha,4.9,0.4,i,Chelsea,FWD,Forward,15,6.0,255.0,28.0,4.0,0.0,0.0,5.0,5.71
 171,Dovin,Oliver Dovin,4.0,0.6,u,Coventry City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 174,Kitching,Liam Kitching,4.0,0.2,u,Coventry City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-198,Henderson,Dean Henderson,4.9,1.0,a,Crystal Palace,GKP,Goalkeeper,17,12.0,1080.0,28.0,0.0,0.0,0.0,0.0,5.71
-200,Lacroix,Maxence Lacroix,5.8,3.7,a,Chelsea,DEF,Defender,17,9.0,724.0,27.0,0.0,1.0,1.0,0.0,4.66
-208,Sarr,Ismaïla Sarr,6.1,0.5,i,Crystal Palace,MID,Midfielder,11,2.0,15.0,2.0,0.0,0.0,0.0,0.0,0.33
+198,Henderson,Dean Henderson,4.9,1.0,a,Crystal Palace,GKP,Goalkeeper,18,13.0,1170.0,29.0,0.0,0.0,0.0,0.0,5.92
+200,Lacroix,Maxence Lacroix,5.8,3.8,a,Chelsea,DEF,Defender,18,10.0,814.0,33.0,0.0,1.0,2.0,0.0,5.69
+208,Sarr,Ismaïla Sarr,6.1,0.4,i,Crystal Palace,MID,Midfielder,11,2.0,15.0,2.0,0.0,0.0,0.0,0.0,0.33
 213,Lerma,Jefferson Lerma Solís,4.8,0.1,a,Crystal Palace,MID,Midfielder,17,13.0,511.0,32.0,1.0,1.0,0.0,2.0,6.67
-224,Nketiah,Eddie Nketiah,5.2,0.3,a,Crystal Palace,FWD,Forward,17,13.0,383.0,22.0,1.0,1.0,1.0,0.0,4.23
-229,Tarkowski,James Tarkowski,6.1,10.7,a,Everton,DEF,Defender,17,14.0,1209.0,58.0,1.0,1.0,4.0,7.0,9.51
+224,Nketiah,Eddie Nketiah,5.2,0.3,a,Crystal Palace,FWD,Forward,18,14.0,410.0,23.0,1.0,1.0,1.0,0.0,4.42
+226,Pickford,Jordan Pickford,5.4,7.2,a,Everton,GKP,Goalkeeper,18,18.0,1620.0,56.0,0.0,0.0,5.0,2.0,10.37
+229,Tarkowski,James Tarkowski,6.1,10.4,a,Everton,DEF,Defender,18,15.0,1299.0,66.0,1.0,1.0,5.0,7.0,10.82
 231,Keane,Michael Keane,4.6,0.5,a,Everton,DEF,Defender,14,7.0,323.0,8.0,0.0,0.0,0.0,0.0,1.74
-233,Mykolenko,Vitalii Mykolenko,4.4,2.0,a,Everton,DEF,Defender,17,16.0,1416.0,51.0,0.0,1.0,4.0,4.0,11.59
+233,Mykolenko,Vitalii Mykolenko,4.4,1.9,a,Everton,DEF,Defender,18,17.0,1506.0,57.0,0.0,1.0,5.0,4.0,12.95
 235,Aznou,Adam Aznou,4.0,0.1,u,Everton,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-236,Dewsbury-Hall,Kiernan Dewsbury-Hall,6.6,6.0,a,Everton,MID,Midfielder,17,17.0,1501.0,75.0,4.0,2.0,4.0,13.0,11.36
-238,Grealish,Jack Grealish,6.5,0.3,n,Everton,MID,Midfielder,17,13.0,814.0,21.0,0.0,0.0,1.0,1.0,3.23
 240,Iroegbunam,Tim Iroegbunam,4.9,0.0,i,Hull City,MID,Midfielder,11,9.0,405.0,24.0,1.0,1.0,0.0,3.0,4.9
-244,Armstrong,Harrison Armstrong,5.0,0.2,a,Everton,MID,Midfielder,17,17.0,1155.0,42.0,1.0,1.0,4.0,1.0,8.4
+244,Armstrong,Harrison Armstrong,5.0,0.2,a,Everton,MID,Midfielder,18,18.0,1233.0,45.0,1.0,1.0,5.0,1.0,9.0
 245,Dibling,Tyler Dibling,5.3,0.0,a,Everton,MID,Midfielder,17,9.0,456.0,20.0,1.0,1.0,0.0,0.0,3.77
+249,Barry,Thierno Barry,5.6,8.8,a,Everton,FWD,Forward,18,18.0,1433.0,79.0,7.0,2.0,4.0,10.0,14.11
+250,Leno,Bernd Leno,4.5,3.5,a,Fulham,GKP,Goalkeeper,18,18.0,1620.0,57.0,0.0,0.0,3.0,4.0,12.67
 251,Lecomte,Benjamin Lecomte,3.9,0.8,i,Fulham,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 255,J.Cuenca,Jorge Cuenca Barreno,4.4,0.0,a,Fulham,DEF,Defender,15,2.0,156.0,3.0,0.0,0.0,0.0,0.0,0.68
-263,Kevin,Kevin Santos Lopes de Macedo,5.1,0.0,a,Fulham,MID,Midfielder,16,8.0,235.0,10.0,0.0,0.0,0.0,0.0,1.96
+263,Kevin,Kevin Santos Lopes de Macedo,5.1,0.0,a,Fulham,MID,Midfielder,18,9.0,259.0,11.0,0.0,0.0,0.0,0.0,2.16
+269,Sessegnon,Ryan Sessegnon,4.2,0.2,i,Fulham,DEF,Defender,14,10.0,402.0,14.0,1.0,0.0,0.0,0.0,3.33
 270,Reed,Harrison Reed,4.2,0.9,a,Fulham,MID,Midfielder,17,1.0,45.0,1.0,0.0,0.0,0.0,0.0,0.24
-272,Kusi-Asare,Jonah Kusi-Asare,4.2,3.7,a,Fulham,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 274,Butland,Jack Butland,4.4,0.1,a,Hull City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 276,Lo-Tutala,Thimothée Lo-Tutala,4.0,0.0,u,Hull City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 283,Jacob,Matty Jacob,4.0,0.0,u,Hull City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+286,Belloumi,Mohamed Belloumi,5.0,5.9,a,Hull City,MID,Midfielder,18,17.0,1214.0,73.0,4.0,4.0,5.0,4.0,14.6
 287,Millar,Liam Millar,5.0,0.0,u,Hull City,MID,Midfielder,11,2.0,50.0,6.0,1.0,0.0,0.0,0.0,1.2
-289,Crooks,Matt Crooks,4.3,0.5,a,Hull City,MID,Midfielder,17,13.0,839.0,24.0,0.0,1.0,4.0,0.0,5.58
 291,Matazo,Eliot Matazo,4.5,0.0,i,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 293,Kamara,Abu Kamara,5.0,0.0,u,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-309,Núñez,Marcelino Núñez,4.7,0.1,a,Ipswich Town,MID,Midfielder,16,4.0,152.0,8.0,0.0,0.0,0.0,0.0,1.7
+309,Núñez,Marcelino Núñez,4.7,0.1,a,Ipswich Town,MID,Midfielder,18,5.0,171.0,8.0,0.0,0.0,0.0,0.0,1.7
 317,Hirst,George Hirst,5.0,0.0,u,Ipswich Town,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-318,Philogene,Jaden Philogene,5.3,0.1,a,Ipswich Town,MID,Midfielder,17,9.0,380.0,12.0,0.0,0.0,0.0,0.0,2.26
+318,Philogene,Jaden Philogene,5.3,0.1,a,Ipswich Town,MID,Midfielder,18,10.0,399.0,13.0,0.0,0.0,0.0,0.0,2.45
 324,Mehmeti,Anis Mehmeti,4.7,0.0,a,Ipswich Town,MID,Midfielder,16,1.0,10.0,1.0,0.0,0.0,0.0,0.0,0.21
-331,Gudmundsson,Gabriel Gudmundsson,4.5,0.2,d,Leeds United,DEF,Defender,16,13.0,1044.0,56.0,0.0,2.0,6.0,4.0,12.44
-335,Stach,Anton Stach,5.9,1.3,d,Leeds United,MID,Midfielder,16,14.0,799.0,38.0,1.0,0.0,3.0,3.0,6.44
+327,Bijol,Jaka Bijol,4.8,0.4,a,Leeds United,DEF,Defender,18,7.0,270.0,23.0,0.0,0.0,2.0,2.0,4.79
+334,Muharemović,Tarik Muharemović,5.6,17.6,a,Leeds United,DEF,Defender,18,18.0,1620.0,92.0,0.0,2.0,8.0,3.0,16.43
 337,Aaronson,Brenden Aaronson,5.1,0.3,i,Leeds United,MID,Midfielder,14,12.0,379.0,22.0,1.0,0.0,2.0,1.0,4.31
-338,Ampadu,Ethan Ampadu,5.3,0.6,a,Leeds United,MID,Midfielder,16,16.0,1440.0,57.0,0.0,3.0,7.0,0.0,10.75
+338,Ampadu,Ethan Ampadu,5.3,0.6,a,Leeds United,MID,Midfielder,18,17.0,1530.0,60.0,0.0,3.0,8.0,0.0,11.32
 343,James,Daniel James,4.9,0.1,a,Leeds United,MID,Midfielder,17,7.0,217.0,18.0,1.0,1.0,0.0,2.0,3.67
+346,Calvert-Lewin,Dominic Calvert-Lewin,6.6,32.4,a,Leeds United,FWD,Forward,18,18.0,1545.0,91.0,10.0,2.0,9.0,14.0,13.79
 352,Woodman,Freddie Woodman,3.9,0.8,a,Liverpool,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 355,Davies,Harvey Davies,3.9,0.1,a,Liverpool,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-358,Kerkez,Milos Kerkez,5.2,1.6,s,Liverpool,DEF,Defender,17,17.0,1381.0,45.0,0.0,0.0,5.0,2.0,8.65
+356,Virgil,Virgil van Dijk,6.3,10.4,d,Liverpool,DEF,Defender,14,14.0,1260.0,56.0,0.0,0.0,5.0,1.0,8.89
+358,Kerkez,Milos Kerkez,5.2,1.6,a,Liverpool,DEF,Defender,17,17.0,1381.0,45.0,0.0,0.0,5.0,2.0,8.65
 360,Bradley,Conor Bradley,4.9,0.0,i,Liverpool,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-366,Wirtz,Florian Wirtz,8.1,35.9,a,Liverpool,MID,Midfielder,17,17.0,1340.0,89.0,3.0,8.0,6.0,12.0,10.99
-367,Gakpo,Cody Gakpo,7.0,5.6,d,Liverpool,MID,Midfielder,16,10.0,778.0,58.0,3.0,3.0,5.0,8.0,8.29
+370,Chiesa,Federico Chiesa,5.3,0.1,a,Liverpool,MID,Midfielder,18,3.0,31.0,8.0,1.0,0.0,0.0,0.0,1.51
 374,Endo,Endo Wataru,4.8,0.1,i,Liverpool,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-375,Nyoni,Trey Nyoni,4.8,0.1,a,Liverpool,MID,Midfielder,17,15.0,630.0,24.0,0.0,0.0,1.0,0.0,5.0
 392,Aït-Nouri,Rayan Aït-Nouri,5.1,0.3,a,Manchester City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-397,Semenyo,Antoine Semenyo,8.1,5.1,a,Manchester City,MID,Midfielder,17,12.0,765.0,45.0,2.0,3.0,4.0,2.0,5.56
-399,Cherki,Rayan Cherki,7.4,17.0,a,Manchester City,MID,Midfielder,17,14.0,695.0,60.0,5.0,2.0,3.0,9.0,8.11
 406,Kovačić,Mateo Kovačić,5.3,0.1,i,Manchester City,MID,Midfielder,14,6.0,173.0,10.0,0.0,1.0,0.0,1.0,1.89
 408,Phillips,Kalvin Phillips,5.0,0.0,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-415,Dorgu,Patrick Dorgu,5.7,0.3,d,Manchester United,MID,Midfielder,17,13.0,534.0,33.0,1.0,2.0,1.0,2.0,5.79
+411,Haaland,Erling Haaland,15.9,78.8,a,Manchester City,FWD,Forward,18,18.0,1609.0,128.0,16.0,1.0,5.0,25.0,8.05
 416,De Ligt,Matthijs de Ligt,4.9,0.1,d,Manchester United,DEF,Defender,14,3.0,256.0,7.0,0.0,0.0,0.0,0.0,1.43
-417,Dalot,Diogo Dalot Teixeira,4.6,1.1,a,Manchester United,DEF,Defender,17,17.0,1194.0,27.0,0.0,1.0,0.0,0.0,5.87
+417,Dalot,Diogo Dalot Teixeira,4.6,1.0,a,Manchester United,DEF,Defender,18,18.0,1198.0,28.0,0.0,1.0,0.0,0.0,6.09
 420,Yoro,Leny Yoro,4.8,0.4,i,Manchester United,DEF,Defender,14,11.0,630.0,12.0,0.0,0.0,0.0,0.0,2.5
-423,Shaw,Luke Shaw,4.2,2.8,a,Manchester United,DEF,Defender,17,11.0,875.0,28.0,1.0,1.0,1.0,0.0,6.67
-429,Rashford,Marcus Rashford,6.8,1.4,a,Manchester United,MID,Midfielder,17,9.0,574.0,30.0,1.0,2.0,2.0,3.0,4.41
+423,Shaw,Luke Shaw,4.2,2.8,a,Manchester United,DEF,Defender,18,12.0,965.0,35.0,1.0,1.0,2.0,0.0,8.33
+426,B.Fernandes,Bruno Borges Fernandes,11.8,22.0,a,Manchester United,MID,Midfielder,18,17.0,1530.0,100.0,8.0,5.0,2.0,13.0,8.47
+427,Mbeumo,Bryan Mbeumo,7.5,10.3,a,Manchester United,MID,Midfielder,18,18.0,1389.0,70.0,5.0,3.0,2.0,5.0,9.33
+430,Mount,Mason Mount,5.4,0.1,i,Manchester United,MID,Midfielder,17,11.0,511.0,20.0,0.0,1.0,1.0,0.0,3.7
 437,Bendito Mantato,Bendito Mantato,4.3,0.1,a,Manchester United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-438,Fletcher,Tyler Fletcher,4.3,0.3,a,Manchester United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+438,Fletcher,Tyler Fletcher,4.3,0.3,a,Manchester United,MID,Midfielder,18,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.23
 443,Gillespie,Mark Gillespie,4.4,0.0,a,Newcastle United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-445,Thiaw,Malick Thiaw,4.9,2.0,d,Newcastle United,DEF,Defender,17,16.0,1326.0,51.0,1.0,1.0,3.0,0.0,10.41
-447,Botman,Sven Botman,5.0,0.5,a,Newcastle United,DEF,Defender,16,10.0,664.0,29.0,1.0,0.0,1.0,0.0,5.8
-449,Hall,Lewis Hall,5.2,18.4,a,Newcastle United,DEF,Defender,17,17.0,1529.0,79.0,1.0,2.0,4.0,9.0,15.19
-455,Tonali,Sandro Tonali,5.1,1.4,a,Tottenham Hotspur,MID,Midfielder,17,15.0,1327.0,46.0,0.0,1.0,6.0,2.0,9.02
-457,J.Murphy,Jacob Murphy,5.9,0.2,a,Newcastle United,MID,Midfielder,17,16.0,775.0,50.0,2.0,4.0,2.0,7.0,8.47
-459,L.Miley,Lewis Miley,5.5,0.1,a,Newcastle United,MID,Midfielder,17,15.0,1203.0,36.0,0.0,0.0,3.0,0.0,6.55
-460,Willock,Joe Willock,5.0,0.3,a,Newcastle United,MID,Midfielder,17,16.0,892.0,48.0,2.0,2.0,4.0,3.0,9.6
-464,Wissa,Yoane Wissa,5.7,5.5,a,Newcastle United,FWD,Forward,16,15.0,776.0,25.0,1.0,1.0,2.0,2.0,4.39
+449,Hall,Lewis Hall,5.3,18.2,a,Newcastle United,DEF,Defender,18,18.0,1619.0,82.0,1.0,2.0,4.0,9.0,15.47
+453,Barnes,Harvey Barnes,6.8,30.3,a,Newcastle United,MID,Midfielder,18,18.0,1585.0,115.0,10.0,4.0,4.0,14.0,16.91
+455,Tonali,Sandro Tonali,5.1,1.3,d,Tottenham Hotspur,MID,Midfielder,17,15.0,1327.0,46.0,0.0,1.0,6.0,2.0,9.02
+459,L.Miley,Lewis Miley,5.5,0.1,a,Newcastle United,MID,Midfielder,18,16.0,1293.0,38.0,0.0,0.0,3.0,0.0,6.91
+460,Willock,Joe Willock,5.0,0.3,a,Newcastle United,MID,Midfielder,18,17.0,953.0,50.0,2.0,2.0,4.0,3.0,10.0
 468,John,John Victor Maciel Furtado,4.4,0.1,a,Nottingham Forest,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-473,Aina,Ola Aina,4.0,1.0,a,Nottingham Forest,DEF,Defender,11,7.0,441.0,10.0,0.0,0.0,1.0,0.0,2.5
-480,Gibbs-White,Morgan Gibbs-White,7.9,13.3,a,Nottingham Forest,MID,Midfielder,17,16.0,1440.0,71.0,3.0,4.0,2.0,10.0,8.99
-481,Anderson,Elliot Anderson,6.2,3.6,a,Manchester City,MID,Midfielder,17,17.0,1392.0,62.0,1.0,2.0,5.0,6.0,10.0
+469,N.Williams,Neco Williams,4.7,3.9,a,Nottingham Forest,DEF,Defender,18,18.0,1443.0,50.0,1.0,2.0,2.0,1.0,10.64
+473,Aina,Ola Aina,4.0,1.0,a,Nottingham Forest,DEF,Defender,18,8.0,450.0,11.0,0.0,0.0,1.0,0.0,2.75
+481,Anderson,Elliot Anderson,6.2,3.6,a,Manchester City,MID,Midfielder,18,18.0,1482.0,65.0,1.0,2.0,6.0,6.0,10.48
 482,Hudson-Odoi,Callum Hudson-Odoi,5.7,0.1,a,Nottingham Forest,MID,Midfielder,16,7.0,89.0,6.0,0.0,0.0,0.0,0.0,1.05
-486,McAtee,James McAtee,5.5,0.1,a,Nottingham Forest,MID,Midfielder,17,13.0,1019.0,36.0,0.0,0.0,2.0,1.0,6.55
+486,McAtee,James McAtee,5.5,0.1,a,Nottingham Forest,MID,Midfielder,18,14.0,1099.0,38.0,0.0,0.0,2.0,1.0,6.91
+496,Kinsky,Antonín Kinský,4.5,16.0,a,Tottenham Hotspur,GKP,Goalkeeper,18,18.0,1620.0,74.0,0.0,0.0,7.0,5.0,16.44
 500,Romero,Cristian Romero,5.0,0.1,u,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 505,Spence,Djed Spence,4.5,0.2,u,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-515,Maddison,James Maddison,6.3,1.9,a,Tottenham Hotspur,MID,Midfielder,17,12.0,638.0,55.0,5.0,0.0,4.0,9.0,8.73
-519,Gallagher,Conor Gallagher,5.2,0.1,a,Tottenham Hotspur,MID,Midfielder,17,12.0,471.0,21.0,1.0,0.0,2.0,0.0,4.04
-521,Kulusevski,Dejan Kulusevski,6.5,0.0,a,Tottenham Hotspur,MID,Midfielder,17,10.0,83.0,10.0,0.0,0.0,0.0,0.0,1.54
-525,Fernandes,Mateus Fernandes,5.5,0.6,a,Tottenham Hotspur,MID,Midfielder,17,15.0,874.0,39.0,0.0,1.0,6.0,0.0,7.09
+519,Gallagher,Conor Gallagher,5.2,0.1,a,Tottenham Hotspur,MID,Midfielder,18,13.0,516.0,21.0,1.0,0.0,2.0,0.0,4.04
+525,Fernandes,Mateus Fernandes,5.5,0.6,a,Tottenham Hotspur,MID,Midfielder,18,16.0,964.0,43.0,0.0,1.0,6.0,0.0,7.82
 531,Ellborg,Melker Ellborg,4.4,0.1,a,Sunderland,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-535,Alderete,Omar Alderete,4.8,0.1,d,Sunderland,DEF,Defender,11,4.0,209.0,1.0,0.0,0.0,0.0,0.0,0.21
+533,Mukiele,Nordi Mukiele,5.3,1.8,a,Sunderland,DEF,Defender,18,16.0,1400.0,67.0,1.0,1.0,5.0,3.0,12.64
 537,Seelt,Jenson Seelt,4.5,0.0,u,Sunderland,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+539,O'Nien,Luke O'Nien,3.9,3.6,a,Sunderland,DEF,Defender,18,13.0,1087.0,59.0,1.0,2.0,5.0,2.0,15.13
+543,Diarra,Habib Diarra,5.3,0.0,d,Sunderland,MID,Midfielder,17,7.0,240.0,13.0,0.0,1.0,1.0,0.0,2.45
 544,Xhaka,Granit Xhaka,5.2,1.5,i,Sunderland,MID,Midfielder,11,10.0,813.0,33.0,0.0,1.0,2.0,5.0,6.35
-545,Sadiki,Noah Sadiki,4.7,0.2,a,Sunderland,MID,Midfielder,17,16.0,1312.0,49.0,1.0,0.0,6.0,3.0,10.43
+551,N.Angulo,Nilson Angulo,4.9,0.1,a,Sunderland,MID,Midfielder,17,16.0,847.0,40.0,2.0,1.0,3.0,3.0,8.16
 556,Targett,Matt Targett,3.8,1.0,i,Hull City,DEF,Defender,11,1.0,5.0,1.0,0.0,0.0,0.0,0.0,0.26
-559,Bamba,Aladji Bamba,4.7,0.1,a,Newcastle United,MID,Midfielder,16,7.0,77.0,7.0,0.0,0.0,0.0,0.0,1.49
+559,Bamba,Aladji Bamba,4.7,0.1,a,Newcastle United,MID,Midfielder,18,8.0,105.0,8.0,0.0,0.0,0.0,0.0,1.7
 564,Scherpen,Kjell Scherpen,4.3,0.4,a,Ipswich Town,GKP,Goalkeeper,11,4.0,360.0,7.0,0.0,0.0,0.0,0.0,1.63
-566,Silva,António João Pereira de Albuquerque Tavares da Silva,5.3,7.8,a,AFC Bournemouth,DEF,Defender,17,17.0,1530.0,76.0,1.0,0.0,5.0,6.0,14.34
-570,Palacios,César Palacios,5.2,0.1,a,Fulham,MID,Midfielder,17,14.0,478.0,25.0,1.0,1.0,0.0,1.0,4.81
+565,M.Sangaré,Mamadou Sangaré,5.2,4.3,a,Brentford,MID,Midfielder,18,18.0,1033.0,49.0,0.0,2.0,4.0,3.0,9.42
+570,Palacios,César Palacios,5.1,0.1,a,Fulham,MID,Midfielder,17,14.0,478.0,25.0,1.0,1.0,0.0,1.0,4.9
 573,Sanchez,Juanlu Sánchez,4.3,0.1,i,AFC Bournemouth,DEF,Defender,11,1.0,18.0,1.0,0.0,0.0,0.0,0.0,0.23
-575,Yirenkyi,Caleb Yirenkyi,4.6,0.1,s,Coventry City,MID,Midfielder,17,13.0,725.0,20.0,0.0,0.0,3.0,0.0,4.35
 577,Tomiyasu,Takehiro Tomiyasu,4.3,0.2,a,Crystal Palace,DEF,Defender,11,4.0,189.0,3.0,0.0,0.0,0.0,0.0,0.7
-583,Chavarria,Pep Chavarría,4.9,0.2,a,Chelsea,DEF,Defender,17,15.0,986.0,26.0,0.0,1.0,1.0,0.0,5.31
-584,Hamer,Gustavo Hamer,5.2,0.1,a,Coventry City,MID,Midfielder,17,13.0,450.0,21.0,0.0,1.0,0.0,0.0,4.04
-614,Hadjam,Jaouen Hadjam,4.5,0.0,a,Brighton & Hove Albion,DEF,Defender,16,7.0,115.0,12.0,1.0,0.0,0.0,0.0,2.67
+579,Araujo,Ronald Araujo,5.5,4.7,a,Liverpool,DEF,Defender,18,17.0,1199.0,66.0,0.0,0.0,7.0,3.0,12.0
+584,Hamer,Gustavo Hamer,5.2,0.1,a,Coventry City,MID,Midfielder,18,14.0,459.0,22.0,0.0,1.0,0.0,0.0,4.23
+586,Mendy,Nobel Mendy,4.1,4.0,i,Hull City,DEF,Defender,17,14.0,1112.0,65.0,1.0,1.0,5.0,1.0,15.85
+614,Hadjam,Jaouen Hadjam,4.5,0.0,a,Brighton & Hove Albion,DEF,Defender,17,8.0,205.0,16.0,1.0,0.0,0.0,0.0,3.56
 621,McAidoo,Ryan McAidoo,4.3,0.1,a,Manchester City,MID,Midfielder,10,3.0,32.0,2.0,0.0,0.0,0.0,0.0,0.47
 622,Braithwaite,Kaden Braithwaite,3.9,0.2,a,Manchester City,DEF,Defender,10,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.26
-634,Fernandez-Pardo,Matias Fernandez-Pardo,5.8,0.6,a,Newcastle United,FWD,Forward,15,10.0,569.0,31.0,3.0,0.0,1.0,4.0,5.34
 641,Bard,Melvin Bard,4.5,0.0,a,Leeds United,DEF,Defender,15,7.0,250.0,8.0,0.0,0.0,0.0,0.0,1.78
 649,Maitland-Niles,Ainsley Maitland-Niles,4.3,0.8,a,Everton,DEF,Defender,11,6.0,374.0,28.0,1.0,1.0,2.0,2.0,6.51
-19,Zubimendi,Martín Zubimendi Ibáñez,5.2,0.4,a,Arsenal,MID,Midfielder,16,8.0,107.0,8.0,0.0,0.0,0.0,0.0,1.54
-41,Buendía,Emiliano Buendía Stati,5.6,0.7,a,Aston Villa,MID,Midfielder,17,15.0,888.0,46.0,1.0,4.0,3.0,3.0,8.21
-88,Kayode,Michael Kayode,4.5,7.8,a,Brentford,DEF,Defender,17,17.0,1371.0,65.0,1.0,1.0,7.0,1.0,14.44
-93,Schuster,Jannik Schuster,4.3,0.3,i,Brentford,DEF,Defender,11,4.0,298.0,22.0,0.0,1.0,1.0,3.0,5.12
-111,Steele,Jason Steele,3.8,3.0,a,Brighton & Hove Albion,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-119,Costinha,João Pedro Loureiro da Costa,4.5,0.1,a,Brighton & Hove Albion,DEF,Defender,17,15.0,654.0,32.0,0.0,0.0,4.0,0.0,7.11
+650,Affengruber,David Affengruber,4.2,0.3,a,Fulham,DEF,Defender,16,15.0,1341.0,49.0,0.0,0.0,3.0,0.0,11.67
+19,Zubimendi,Martín Zubimendi Ibáñez,5.2,0.4,a,Arsenal,MID,Midfielder,18,9.0,113.0,9.0,0.0,0.0,0.0,0.0,1.73
+33,Mings,Tyrone Mings,4.4,0.3,s,Aston Villa,DEF,Defender,18,10.0,656.0,27.0,0.0,0.0,4.0,1.0,6.14
+41,Buendía,Emiliano Buendía Stati,5.6,0.7,a,Aston Villa,MID,Midfielder,18,16.0,897.0,47.0,1.0,4.0,3.0,3.0,8.39
+86,Lewis-Potter,Keane Lewis-Potter,5.7,4.7,a,Brentford,MID,Midfielder,18,18.0,1369.0,78.0,5.0,1.0,7.0,9.0,13.68
+93,Schuster,Jannik Schuster,4.3,0.2,i,Brentford,DEF,Defender,11,4.0,298.0,22.0,0.0,1.0,1.0,3.0,5.12
+111,Steele,Jason Steele,3.8,3.1,a,Brighton & Hove Albion,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+119,Costinha,João Pedro Loureiro da Costa,4.5,0.1,a,Brighton & Hove Albion,DEF,Defender,18,16.0,667.0,33.0,0.0,0.0,4.0,0.0,7.33
 126,O'Riley,Matt O'Riley,5.4,0.1,a,Brighton & Hove Albion,MID,Midfielder,11,2.0,10.0,2.0,0.0,0.0,0.0,0.0,0.37
-222,Strand Larsen,Jørgen Strand Larsen,5.8,0.4,a,Crystal Palace,FWD,Forward,17,13.0,735.0,41.0,3.0,2.0,1.0,3.0,7.07
+222,Strand Larsen,Jørgen Strand Larsen,5.8,0.4,a,Crystal Palace,FWD,Forward,18,14.0,797.0,43.0,3.0,2.0,2.0,3.0,7.41
 376,Bajcetic,Stefan Bajčetić Maquieira,5.0,0.0,u,Liverpool,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-405,N.Gonzalez,Nico González Iglesias,5.5,0.2,a,Newcastle United,MID,Midfielder,17,13.0,829.0,36.0,0.0,1.0,4.0,2.0,6.55
+405,N.Gonzalez,Nico González Iglesias,5.5,0.2,a,Newcastle United,MID,Midfielder,18,14.0,919.0,40.0,0.0,1.0,4.0,2.0,7.27
 414,Heaton,Tom Heaton,4.0,0.1,a,Manchester United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 435,Lacey,Shea Lacey,4.9,0.1,a,Manchester United,MID,Midfielder,17,7.0,98.0,7.0,0.0,0.0,0.0,0.0,1.43
 461,Touré,Bazoumana Touré,5.6,0.1,a,Newcastle United,MID,Midfielder,15,7.0,132.0,12.0,1.0,0.0,0.0,0.0,2.14
+483,Ndoye,Dan Ndoye,5.4,0.4,d,Nottingham Forest,MID,Midfielder,18,17.0,961.0,55.0,4.0,1.0,2.0,5.0,10.19
 523,Moore,Mikey Moore,5.0,0.0,u,Tottenham Hotspur,MID,Midfielder,11,2.0,89.0,3.0,0.0,0.0,0.0,0.0,0.6
-529,Roefs,Robin Roefs,4.8,2.1,a,Sunderland,GKP,Goalkeeper,17,17.0,1530.0,64.0,0.0,0.0,6.0,9.0,13.33
-553,Isidor,Wilson Isidor,5.3,0.7,a,Sunderland,FWD,Forward,17,14.0,648.0,43.0,3.0,2.0,2.0,6.0,8.11
+553,Isidor,Wilson Isidor,5.3,0.7,a,Sunderland,FWD,Forward,18,15.0,718.0,45.0,3.0,2.0,2.0,6.0,8.49
 560,Penders,Mike Penders,4.4,0.2,a,Chelsea,GKP,Goalkeeper,11,4.0,285.0,9.0,0.0,0.0,1.0,0.0,2.05
-567,Horníček,Lukás Hornícek,5.0,1.2,a,Newcastle United,GKP,Goalkeeper,17,17.0,1530.0,56.0,0.0,0.0,4.0,4.0,11.2
-571,Florentino,Florentino Ibrain Morris Luís,4.8,0.1,a,Ipswich Town,MID,Midfielder,17,14.0,782.0,41.0,2.0,0.0,1.0,3.0,8.54
-591,Enciso,Julio Enciso,5.5,0.8,a,Ipswich Town,MID,Midfielder,17,17.0,1332.0,54.0,2.0,3.0,0.0,6.0,9.82
-46,Barkley,Ross Barkley,4.8,0.2,a,Aston Villa,MID,Midfielder,17,15.0,517.0,21.0,0.0,0.0,2.0,0.0,4.38
-304,O'Shea,Dara O'Shea,3.9,2.2,a,Ipswich Town,DEF,Defender,17,17.0,1530.0,47.0,1.0,0.0,1.0,3.0,12.05
+571,Florentino,Florentino Ibrain Morris Luís,4.8,0.1,a,Ipswich Town,MID,Midfielder,18,15.0,798.0,42.0,2.0,0.0,1.0,3.0,8.75
+606,Rowe,Triston Rowe,3.9,0.1,a,Aston Villa,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+46,Barkley,Ross Barkley,4.8,0.2,a,Aston Villa,MID,Midfielder,18,16.0,526.0,22.0,0.0,0.0,2.0,0.0,4.58
+304,O'Shea,Dara O'Shea,3.8,2.2,a,Ipswich Town,DEF,Defender,18,18.0,1620.0,47.0,1.0,0.0,1.0,3.0,12.37
 398,Foden,Phil Foden,6.7,1.4,a,Manchester City,MID,Midfielder,16,12.0,494.0,26.0,1.0,2.0,0.0,3.0,3.88
-542,E.Le Fée,Enzo Le Fée,5.6,1.5,d,Sunderland,MID,Midfielder,13,12.0,1021.0,50.0,3.0,1.0,4.0,5.0,8.93
 578,Mudryk,Mykhailo Mudryk,5.2,0.0,i,Tottenham Hotspur,MID,Midfielder,11,1.0,16.0,1.0,0.0,0.0,0.0,0.0,0.19
-164,Quenda,Geovany Quenda,5.2,0.0,a,Chelsea,MID,Midfielder,17,9.0,134.0,11.0,0.0,0.0,1.0,0.0,2.12
+154,Palmer,Cole Palmer,9.5,16.1,a,Chelsea,MID,Midfielder,18,18.0,1517.0,75.0,4.0,6.0,4.0,4.0,7.89
+164,Quenda,Geovany Quenda,5.2,0.0,a,Chelsea,MID,Midfielder,18,10.0,144.0,12.0,0.0,0.0,1.0,0.0,2.31
 599,Cherif,Sidiki Cherif,5.0,0.3,a,Coventry City,FWD,Forward,17,13.0,471.0,26.0,1.0,1.0,1.0,3.0,5.2
 549,Talbi,Chemsdine Talbi,5.2,0.1,i,Sunderland,MID,Midfielder,15,9.0,501.0,17.0,0.0,0.0,3.0,0.0,3.27
-60,Hill,James Hill,6.0,13.6,a,AFC Bournemouth,DEF,Defender,17,17.0,1530.0,86.0,1.0,2.0,5.0,7.0,14.33
+60,Hill,James Hill,6.0,11.5,d,AFC Bournemouth,DEF,Defender,18,18.0,1574.0,86.0,1.0,2.0,5.0,7.0,14.33
+258,Castagne,Timothy Castagne,4.4,0.8,a,Fulham,DEF,Defender,18,15.0,1097.0,52.0,0.0,2.0,5.0,4.0,11.82
 658,Ibrahim,Younes Ibrahim,4.5,0.0,a,Brighton & Hove Albion,MID,Midfielder,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 659,Miley,Mason Miley,4.5,0.1,a,Newcastle United,MID,Midfielder,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-661,Balcombe,Ellery Balcombe,4.0,0.2,a,Brentford,GKP,Goalkeeper,13,1.0,90.0,6.0,0.0,0.0,1.0,0.0,1.5
 663,Pivas,Miodrag Pivas,4.0,0.0,a,Newcastle United,DEF,Defender,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 664,Salia,Vakhtang Salia,4.5,0.2,a,Newcastle United,FWD,Forward,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 677,Jones,Jenson Jones,4.0,0.0,a,Sunderland,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -350,181 +348,185 @@
 689,Knightbridge,Jacob Knightbridge,4.0,0.0,a,Tottenham Hotspur,GKP,Goalkeeper,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2,Arrizabalaga,Kepa Arrizabalaga Revuelta,4.9,0.1,a,Arsenal,GKP,Goalkeeper,11,1.0,20.0,1.0,0.0,0.0,0.0,0.0,0.2
 3,Meslier,Illan Meslier,4.8,0.0,a,Arsenal,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-6,Saliba,William Saliba,5.9,1.7,a,Arsenal,DEF,Defender,17,3.0,270.0,9.0,0.0,0.0,0.0,0.0,1.53
 7,Lewis-Skelly,Myles Lewis-Skelly,5.2,0.4,a,Arsenal,MID,Midfielder,15,12.0,501.0,18.0,0.0,0.0,3.0,0.0,3.46
-9,Hincapie,Piero Hincapié,5.2,0.8,a,Arsenal,DEF,Defender,17,11.0,374.0,18.0,1.0,0.0,0.0,0.0,3.46
-12,Saka,Bukayo Saka,9.4,4.5,i,Arsenal,MID,Midfielder,11,7.0,596.0,37.0,3.0,0.0,4.0,4.0,3.94
+8,Calafiori,Riccardo Calafiori,5.4,31.8,a,Arsenal,DEF,Defender,17,15.0,1088.0,65.0,1.0,3.0,6.0,3.0,12.04
 30,Digne,Lucas Digne,4.5,0.0,u,Aston Villa,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-37,Lindelöf,Victor Lindelöf,4.5,0.4,i,Aston Villa,DEF,Defender,15,14.0,1226.0,32.0,0.0,0.0,2.0,1.0,7.11
 48,Onana,Amadou Onana,4.9,0.0,i,Aston Villa,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-54,Gomes,Joao Gomes,5.5,0.1,s,Aston Villa,MID,Midfielder,16,12.0,748.0,38.0,2.0,2.0,2.0,6.0,6.91
-61,Truffert,Adrien Truffert,5.4,2.9,s,AFC Bournemouth,DEF,Defender,17,17.0,1513.0,49.0,0.0,1.0,5.0,3.0,9.07
-62,Diakité,Bafodé Diakité,4.9,0.1,a,AFC Bournemouth,DEF,Defender,16,7.0,57.0,7.0,0.0,0.0,0.0,0.0,1.43
+62,Diakité,Bafodé Diakité,4.9,0.1,a,AFC Bournemouth,DEF,Defender,18,8.0,102.0,8.0,0.0,0.0,0.0,0.0,1.63
 63,Milosavljević,Veljko Milosavljevic,4.9,0.0,a,AFC Bournemouth,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-68,Tavernier,Marcus Tavernier,6.7,29.7,a,AFC Bournemouth,MID,Midfielder,17,17.0,1364.0,86.0,6.0,1.0,5.0,17.0,12.84
-70,Kluivert,Justin Kluivert,5.9,1.2,a,AFC Bournemouth,MID,Midfielder,17,14.0,920.0,54.0,3.0,3.0,6.0,2.0,9.15
-74,Brooks,David Brooks,4.9,0.0,a,AFC Bournemouth,MID,Midfielder,16,10.0,171.0,9.0,0.0,0.0,0.0,0.0,1.84
-78,Kroupi.Jr,Junior Kroupi,7.3,0.6,a,AFC Bournemouth,MID,Midfielder,17,10.0,328.0,15.0,0.0,1.0,1.0,0.0,2.05
-79,Evanilson,Francisco Evanilson de Lima Barbosa,6.6,22.6,a,AFC Bournemouth,FWD,Forward,17,17.0,1341.0,83.0,6.0,5.0,8.0,12.0,12.58
-82,Kelleher,Caoimhín Kelleher,5.0,5.7,a,Brentford,GKP,Goalkeeper,16,16.0,1380.0,63.0,0.0,0.0,6.0,5.0,12.6
+68,Tavernier,Marcus Tavernier,6.6,23.6,a,AFC Bournemouth,MID,Midfielder,18,18.0,1391.0,87.0,6.0,1.0,5.0,17.0,13.18
+70,Kluivert,Justin Kluivert,5.9,1.2,a,AFC Bournemouth,MID,Midfielder,18,15.0,1010.0,68.0,4.0,4.0,7.0,5.0,11.53
+74,Brooks,David Brooks,4.9,0.0,a,AFC Bournemouth,MID,Midfielder,18,11.0,199.0,15.0,1.0,0.0,0.0,0.0,3.06
+78,Kroupi.Jr,Junior Kroupi,7.3,0.6,a,AFC Bournemouth,MID,Midfielder,18,11.0,390.0,18.0,0.0,1.0,2.0,0.0,2.47
 84,Collins,Nathan Collins,5.4,0.6,i,Brentford,DEF,Defender,11,4.0,241.0,11.0,0.0,0.0,1.0,0.0,2.04
+87,Ajer,Kristoffer Ajer,4.8,8.6,a,Brentford,DEF,Defender,18,17.0,1530.0,77.0,2.0,0.0,6.0,2.0,16.04
+95,O.Dango,Dango Ouattara,6.4,5.6,a,Brentford,MID,Midfielder,18,18.0,968.0,70.0,3.0,5.0,5.0,8.0,10.94
 99,Milambo,Antoni Milambo,5.0,0.0,a,Brentford,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-105,Anthony,Jaidon Anthony,5.9,0.6,a,Brentford,MID,Midfielder,17,16.0,1051.0,59.0,2.0,4.0,6.0,5.0,10.0
-110,Rushworth,Carl Rushworth,4.4,0.8,a,Coventry City,GKP,Goalkeeper,17,17.0,1530.0,43.0,0.0,1.0,2.0,2.0,9.77
-123,Hinshelwood,Jack Hinshelwood,5.8,0.8,a,Brighton & Hove Albion,MID,Midfielder,17,11.0,505.0,50.0,5.0,0.0,4.0,6.0,8.62
-125,Georginio,Georginio Rutter,5.1,0.3,a,Brighton & Hove Albion,FWD,Forward,16,13.0,442.0,23.0,0.0,2.0,3.0,0.0,4.51
-129,Ayari,Yasin Ayari,5.2,1.4,a,Brighton & Hove Albion,MID,Midfielder,17,16.0,1049.0,63.0,4.0,1.0,9.0,4.0,12.12
+105,Anthony,Jaidon Anthony,5.9,0.7,a,Brentford,MID,Midfielder,18,17.0,1123.0,67.0,3.0,4.0,6.0,6.0,11.36
+107,Furo,Kaye Furo,4.4,0.4,a,Brentford,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+110,Rushworth,Carl Rushworth,4.4,0.8,a,Coventry City,GKP,Goalkeeper,18,18.0,1620.0,45.0,0.0,1.0,2.0,2.0,10.23
+115,De Cuyper,Maxim De Cuyper,5.9,56.8,a,Brighton & Hove Albion,DEF,Defender,18,18.0,1461.0,117.0,2.0,7.0,11.0,12.0,19.83
+125,Georginio,Georginio Rutter,5.1,0.3,a,Brighton & Hove Albion,FWD,Forward,18,14.0,450.0,24.0,0.0,2.0,3.0,0.0,4.71
 131,Baleba,Carlos Baleba,4.8,0.1,i,Manchester United,MID,Midfielder,11,4.0,232.0,8.0,0.0,0.0,0.0,0.0,1.67
 132,Howell,Harry Howell,4.5,0.0,u,Brighton & Hove Albion,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 137,Tzimas,Stefanos Tzimas,5.4,0.0,d,Brighton & Hove Albion,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+138,Kostoulas,Charalampos Kostoulas,5.4,5.8,a,Brighton & Hove Albion,FWD,Forward,18,18.0,1145.0,80.0,6.0,5.0,8.0,13.0,14.81
 141,Jörgensen,Filip Jörgensen,5.0,0.0,u,Chelsea,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-144,Gusto,Malo Gusto,4.7,0.7,a,Chelsea,DEF,Defender,17,13.0,549.0,23.0,0.0,1.0,1.0,2.0,4.89
-153,Disasi,Axel Disasi,4.4,0.1,a,Crystal Palace,DEF,Defender,17,12.0,949.0,33.0,1.0,1.0,0.0,0.0,7.5
-158,Gittens,Jamie Bynoe-Gittens,5.8,0.0,a,Chelsea,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+153,Disasi,Axel Disasi,4.4,0.1,a,Crystal Palace,DEF,Defender,18,13.0,1039.0,35.0,1.0,1.0,0.0,0.0,7.95
+155,Enzo,Enzo Fernández,6.8,3.7,a,Manchester City,MID,Midfielder,18,17.0,1093.0,56.0,3.0,1.0,6.0,3.0,8.24
+158,Gittens,Jamie Bynoe-Gittens,5.8,0.0,a,Chelsea,MID,Midfielder,18,1.0,6.0,1.0,0.0,0.0,0.0,0.0,0.17
+159,Caicedo,Moisés Caicedo Corozo,5.3,1.8,a,Chelsea,MID,Midfielder,18,14.0,1053.0,61.0,3.0,1.0,5.0,6.0,11.51
 168,Marc Guiu,Marc Guiu Paz,5.0,0.1,u,Chelsea,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 172,Wilson,Ben Wilson,4.3,0.3,a,Coventry City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-173,Thomas,Bobby Thomas,3.9,5.9,a,Coventry City,DEF,Defender,17,15.0,1306.0,51.0,0.0,0.0,3.0,3.0,13.08
-175,van Ewijk,Milan van Ewijk,3.8,6.1,a,Coventry City,DEF,Defender,17,16.0,1412.0,34.0,0.0,1.0,1.0,0.0,8.95
+175,van Ewijk,Milan van Ewijk,3.8,6.2,a,Coventry City,DEF,Defender,18,17.0,1502.0,40.0,0.0,2.0,1.0,0.0,10.53
 178,Bidwell,Jake Bidwell,3.9,0.1,a,Coventry City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 180,Woolfenden,Luke Woolfenden,3.9,0.1,i,Coventry City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 181,Brau,Miguel Brau,4.0,0.0,u,Coventry City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+182,Amenda,Aurèle Amenda,3.8,0.5,a,Coventry City,DEF,Defender,17,6.0,497.0,7.0,0.0,0.0,0.0,0.0,1.84
+183,Rudoni,Jack Rudoni,5.0,3.2,a,Coventry City,MID,Midfielder,18,17.0,1295.0,82.0,5.0,3.0,3.0,9.0,16.4
 190,Tchaouna,Loum Tchaouna,5.2,0.1,a,Coventry City,MID,Midfielder,11,5.0,215.0,6.0,0.0,0.0,0.0,0.0,1.15
 192,Andrews,Kai Andrews,4.5,0.1,u,Coventry City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-204,Mitchell,Tyrick Mitchell,4.2,2.4,a,Crystal Palace,DEF,Defender,17,14.0,1188.0,38.0,2.0,0.0,1.0,3.0,9.05
+201,Muñoz,Daniel Muñoz Mejía,5.2,3.3,d,Nottingham Forest,DEF,Defender,17,16.0,1212.0,37.0,0.0,2.0,1.0,2.0,7.12
+204,Mitchell,Tyrick Mitchell,4.2,2.4,a,Crystal Palace,DEF,Defender,18,15.0,1215.0,38.0,2.0,0.0,1.0,3.0,9.05
 205,Sosa,Borna Sosa,4.5,0.0,u,Crystal Palace,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 217,M.França,Matheus França de Oliveira,4.9,0.0,u,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 218,Doucouré,Cheick Doucouré,4.7,0.0,d,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-223,Mateta,Jean-Philippe Mateta,6.3,2.0,i,Crystal Palace,FWD,Forward,16,8.0,489.0,38.0,5.0,0.0,2.0,7.0,6.03
 225,Uche,Christantus Uche,5.0,0.0,u,Crystal Palace,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-239,Garner,James Garner,6.0,0.2,a,Everton,MID,Midfielder,16,16.0,1312.0,49.0,0.0,1.0,3.0,1.0,8.17
-241,McNeil,Dwight McNeil,5.2,0.1,a,Crystal Palace,MID,Midfielder,16,13.0,585.0,18.0,0.0,0.0,1.0,0.0,3.46
-246,Röhl,Merlin Röhl,4.9,0.0,a,Everton,MID,Midfielder,17,14.0,1013.0,29.0,0.0,1.0,2.0,0.0,5.92
-250,Leno,Bernd Leno,4.5,3.7,a,Fulham,GKP,Goalkeeper,17,17.0,1530.0,55.0,0.0,0.0,3.0,4.0,12.22
-254,Robinson,Antonee Robinson,4.3,0.9,a,Fulham,DEF,Defender,16,15.0,1157.0,40.0,0.0,1.0,3.0,3.0,9.3
-256,Tete,Kenny Tete,4.4,0.2,a,Fulham,DEF,Defender,17,12.0,691.0,25.0,1.0,0.0,0.0,0.0,5.68
-268,King,Josh King,5.1,1.0,i,Fulham,MID,Midfielder,14,14.0,1063.0,50.0,2.0,2.0,6.0,4.0,9.8
-269,Sessegnon,Ryan Sessegnon,4.3,0.2,i,Fulham,DEF,Defender,14,10.0,402.0,14.0,1.0,0.0,0.0,0.0,3.26
-282,Giles,Ryan Giles,4.0,1.5,d,Hull City,DEF,Defender,15,15.0,934.0,49.0,0.0,2.0,5.0,4.0,12.25
-286,Belloumi,Mohamed Belloumi,5.0,6.2,a,Hull City,MID,Midfielder,17,16.0,1157.0,72.0,4.0,4.0,5.0,4.0,14.4
+230,Branthwaite,Jarrad Branthwaite,5.5,2.3,a,Everton,DEF,Defender,18,17.0,1519.0,73.0,0.0,1.0,5.0,3.0,13.27
+236,Dewsbury-Hall,Kiernan Dewsbury-Hall,6.6,5.1,a,Everton,MID,Midfielder,18,18.0,1591.0,78.0,4.0,2.0,5.0,13.0,11.82
+237,Ndiaye,Iliman Ndiaye,5.6,3.8,a,Manchester City,MID,Midfielder,18,18.0,1209.0,58.0,1.0,5.0,4.0,1.0,10.36
+238,Grealish,Jack Grealish,6.5,0.3,a,Everton,MID,Midfielder,17,13.0,814.0,21.0,0.0,0.0,1.0,1.0,3.23
+239,Garner,James Garner,6.0,0.2,a,Everton,MID,Midfielder,18,17.0,1402.0,52.0,0.0,1.0,4.0,1.0,8.67
+241,McNeil,Dwight McNeil,5.2,0.1,a,Crystal Palace,MID,Midfielder,18,14.0,647.0,23.0,0.0,0.0,2.0,0.0,4.42
+246,Röhl,Merlin Röhl,4.9,0.0,a,Everton,MID,Midfielder,18,15.0,1018.0,30.0,0.0,1.0,2.0,0.0,6.12
+254,Robinson,Antonee Robinson,4.3,0.9,a,Fulham,DEF,Defender,18,16.0,1247.0,42.0,0.0,1.0,3.0,3.0,9.77
+256,Tete,Kenny Tete,4.4,0.2,a,Fulham,DEF,Defender,18,13.0,756.0,26.0,1.0,0.0,0.0,0.0,5.91
+268,King,Josh King,5.0,0.9,i,Fulham,MID,Midfielder,14,14.0,1063.0,50.0,2.0,2.0,6.0,4.0,10.0
+271,Muniz,Rodrigo Muniz Carvalho,5.3,0.8,a,Fulham,FWD,Forward,18,16.0,766.0,47.0,4.0,1.0,1.0,7.0,8.87
+272,Kusi-Asare,Jonah Kusi-Asare,4.2,3.6,a,Fulham,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+277,Egan,John Egan,3.9,5.5,a,Hull City,DEF,Defender,18,16.0,1352.0,62.0,1.0,0.0,5.0,1.0,15.9
+282,Giles,Ryan Giles,4.0,1.5,a,Hull City,DEF,Defender,18,16.0,1024.0,49.0,0.0,2.0,5.0,4.0,12.25
 288,Dowell,Kieran Dowell,4.2,0.3,a,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+289,Crooks,Matt Crooks,4.3,0.6,a,Hull City,MID,Midfielder,18,14.0,929.0,27.0,0.0,1.0,4.0,0.0,6.28
 298,Destan,Enis Destan,4.5,0.1,u,Hull City,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 302,Button,David Button,3.9,0.5,a,Ipswich Town,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-305,Davis,Leif Davis,3.9,4.8,a,Ipswich Town,DEF,Defender,17,17.0,1447.0,47.0,3.0,2.0,1.0,1.0,12.05
 312,Taylor,Jack Taylor,4.4,0.0,a,Ipswich Town,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-313,Clarke,Jack Clarke,5.2,0.1,a,Ipswich Town,MID,Midfielder,17,16.0,572.0,38.0,2.0,2.0,1.0,3.0,7.31
-315,Fatawu,Abdul Fatawu,5.3,0.1,a,Ipswich Town,MID,Midfielder,17,16.0,1039.0,30.0,0.0,2.0,1.0,0.0,5.66
-316,Emersonn,Emersonn Correia da Silva,5.3,2.1,d,Ipswich Town,FWD,Forward,15,15.0,930.0,45.0,3.0,1.0,0.0,6.0,8.49
-320,Akpom,Chuba Akpom,4.9,0.6,a,Ipswich Town,FWD,Forward,17,11.0,174.0,15.0,1.0,0.0,0.0,0.0,3.06
-321,Walle Egeli,Sindre Walle Egeli,4.3,2.0,a,Ipswich Town,FWD,Forward,11,2.0,19.0,2.0,0.0,0.0,0.0,0.0,0.47
+313,Clarke,Jack Clarke,5.1,0.1,a,Ipswich Town,MID,Midfielder,18,17.0,642.0,40.0,2.0,2.0,1.0,3.0,7.84
+315,Fatawu,Abdul Fatawu,5.3,0.1,a,Ipswich Town,MID,Midfielder,18,17.0,1073.0,30.0,0.0,2.0,1.0,0.0,5.66
+320,Akpom,Chuba Akpom,4.9,0.6,a,Ipswich Town,FWD,Forward,18,12.0,229.0,16.0,1.0,0.0,0.0,0.0,3.27
+321,Walle Egeli,Sindre Walle Egeli,4.2,2.0,a,Ipswich Town,FWD,Forward,11,2.0,19.0,2.0,0.0,0.0,0.0,0.0,0.48
 323,McAteer,Kasey McAteer,4.2,0.8,a,Ipswich Town,MID,Midfielder,11,3.0,42.0,3.0,0.0,0.0,0.0,0.0,0.71
-327,Bijol,Jaka Bijol,4.9,0.5,a,Leeds United,DEF,Defender,14,6.0,259.0,22.0,0.0,0.0,2.0,2.0,4.49
-328,Struijk,Pascal Struijk,4.9,0.2,a,Brighton & Hove Albion,DEF,Defender,17,10.0,650.0,32.0,0.0,0.0,5.0,0.0,6.53
+328,Struijk,Pascal Struijk,4.9,0.2,a,Brighton & Hove Albion,DEF,Defender,18,11.0,740.0,34.0,0.0,0.0,5.0,0.0,6.94
+330,Bogle,Jayden Bogle,5.0,13.2,a,Leeds United,DEF,Defender,18,17.0,1435.0,91.0,2.0,1.0,10.0,8.0,18.2
 333,Bornauw,Sebastiaan Bornauw,4.5,0.0,u,Leeds United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+336,Okafor,Noah Okafor,5.6,0.5,a,Leeds United,MID,Midfielder,18,15.0,823.0,52.0,4.0,0.0,5.0,4.0,9.29
 341,Gnonto,Wilfried Gnonto,5.0,0.0,u,Leeds United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 342,Harrison,Jack Harrison,5.0,0.0,u,Leeds United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-345,Tanaka,Tanaka Ao,4.9,0.3,a,Leeds United,MID,Midfielder,17,16.0,1137.0,43.0,0.0,2.0,7.0,0.0,8.78
-347,Nmecha,Lukas Nmecha,5.2,0.3,a,Leeds United,FWD,Forward,17,15.0,274.0,22.0,0.0,2.0,1.0,0.0,4.23
+345,Tanaka,Tanaka Ao,4.9,0.3,a,Leeds United,MID,Midfielder,18,17.0,1197.0,46.0,0.0,2.0,8.0,0.0,9.39
+347,Nmecha,Lukas Nmecha,5.2,0.3,a,Leeds United,FWD,Forward,18,16.0,297.0,23.0,0.0,2.0,1.0,0.0,4.42
 348,Piroe,Joël Piroe,5.0,0.0,u,Leeds United,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 349,Mateo Joseph,Mateo Joseph Fernández-Regatillo,4.4,0.0,i,Leeds United,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 351,Mamardashvili,Giorgi Mamardashvili,4.8,0.1,a,Liverpool,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-356,Virgil,Virgil van Dijk,6.4,11.0,d,Liverpool,DEF,Defender,14,14.0,1260.0,56.0,0.0,0.0,5.0,1.0,8.75
-370,Chiesa,Federico Chiesa,5.3,0.0,a,Liverpool,MID,Midfielder,17,2.0,10.0,2.0,0.0,0.0,0.0,0.0,0.38
+366,Wirtz,Florian Wirtz,8.1,37.8,a,Liverpool,MID,Midfielder,18,18.0,1430.0,105.0,4.0,10.0,6.0,15.0,12.96
+375,Nyoni,Trey Nyoni,4.8,0.3,a,Liverpool,MID,Midfielder,18,16.0,720.0,33.0,1.0,0.0,1.0,0.0,6.88
+377,Munoz,Victor Munoz,6.4,0.6,d,Liverpool,MID,Midfielder,17,16.0,818.0,46.0,3.0,2.0,2.0,2.0,7.19
 378,McConnell,James McConnell,4.3,0.2,a,Liverpool,MID,Midfielder,16,2.0,2.0,2.0,0.0,0.0,0.0,0.0,0.47
 383,Elliott,Harvey Elliott,5.4,0.0,u,Liverpool,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-385,Trafford,James Trafford,5.2,11.5,a,Leeds United,GKP,Goalkeeper,17,17.0,1530.0,85.0,0.0,0.0,7.0,14.0,16.35
+385,Trafford,James Trafford,5.3,12.2,a,Leeds United,GKP,Goalkeeper,18,18.0,1620.0,91.0,0.0,0.0,8.0,14.0,17.17
 386,Bettinelli,Marcus Bettinelli,4.4,0.0,a,Manchester City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-390,Rúben,Rúben dos Santos Gato Alves Dias,5.4,1.6,a,Manchester City,DEF,Defender,17,15.0,1342.0,41.0,0.0,0.0,4.0,0.0,7.59
+390,Rúben,Rúben dos Santos Gato Alves Dias,5.4,1.6,a,Manchester City,DEF,Defender,18,16.0,1432.0,48.0,0.0,0.0,5.0,1.0,8.89
+391,Gvardiol,Joško Gvardiol,5.5,17.5,a,Manchester City,DEF,Defender,17,17.0,1186.0,71.0,1.0,8.0,3.0,6.0,12.91
 394,Alleyne,Max Alleyne,5.0,0.0,u,Manchester City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 396,Vitor Reis,Vitor de Oliveira Nunes dos Reis,4.4,0.0,a,Manchester City,DEF,Defender,11,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.23
-400,Doku,Jérémy Doku,7.4,3.1,a,Manchester City,MID,Midfielder,17,13.0,916.0,52.0,2.0,4.0,1.0,6.0,7.03
-401,Marmoush,Omar Marmoush,7.0,1.5,a,Tottenham Hotspur,FWD,Forward,16,15.0,862.0,35.0,1.0,1.0,6.0,3.0,5.0
+397,Semenyo,Antoine Semenyo,8.1,5.0,a,Manchester City,MID,Midfielder,18,13.0,855.0,48.0,2.0,3.0,5.0,2.0,5.93
+399,Cherki,Rayan Cherki,7.4,16.2,a,Manchester City,MID,Midfielder,18,15.0,758.0,63.0,5.0,2.0,4.0,9.0,8.51
+400,Doku,Jérémy Doku,7.4,3.1,a,Manchester City,MID,Midfielder,18,14.0,979.0,54.0,2.0,4.0,2.0,6.0,7.3
+401,Marmoush,Omar Marmoush,7.0,1.4,n,Tottenham Hotspur,FWD,Forward,18,16.0,934.0,42.0,2.0,1.0,6.0,5.0,6.0
 409,Mukasa,Divine Mukasa,4.5,0.1,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 410,Monga,Jeremy Monga,4.9,0.0,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-411,Haaland,Erling Haaland,15.9,79.1,a,Manchester City,FWD,Forward,17,17.0,1519.0,126.0,16.0,1.0,4.0,25.0,7.92
-412,Lammens,Senne Lammens,4.7,5.9,a,Manchester United,GKP,Goalkeeper,17,17.0,1530.0,38.0,0.0,0.0,1.0,0.0,8.09
 424,Amass,Harry Amass,3.9,0.2,a,Manchester United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-426,B.Fernandes,Bruno Borges Fernandes,11.7,21.7,a,Manchester United,MID,Midfielder,17,16.0,1440.0,92.0,7.0,5.0,1.0,11.0,7.86
-428,Cunha,Matheus Santos Carneiro da Cunha,7.7,4.9,d,Manchester United,MID,Midfielder,16,15.0,883.0,63.0,3.0,4.0,1.0,9.0,8.18
-430,Mount,Mason Mount,5.4,0.1,a,Manchester United,MID,Midfielder,17,11.0,511.0,20.0,0.0,1.0,1.0,0.0,3.7
+428,Cunha,Matheus Santos Carneiro da Cunha,7.6,4.3,d,Manchester United,MID,Midfielder,16,15.0,883.0,63.0,3.0,4.0,1.0,9.0,8.29
 442,Pope,Nick Pope,4.8,0.8,a,Newcastle United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 444,Jaouen,Ewen Jaouen,4.4,0.0,i,Newcastle United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-456,J.Ramsey,Jacob Ramsey,4.8,0.2,a,Newcastle United,MID,Midfielder,17,12.0,635.0,26.0,1.0,1.0,3.0,2.0,5.42
-458,Joelinton,Joelinton Cássio Apolinário de Lira,5.4,0.0,a,Newcastle United,MID,Midfielder,17,8.0,495.0,20.0,1.0,1.0,2.0,0.0,3.7
-465,Osula,William Osula,5.8,0.4,a,Newcastle United,FWD,Forward,17,12.0,670.0,30.0,1.0,2.0,3.0,3.0,5.17
-467,Sels,Matz Sels,4.9,1.2,a,Nottingham Forest,GKP,Goalkeeper,17,17.0,1530.0,39.0,0.0,0.0,2.0,0.0,7.96
-469,N.Williams,Neco Williams,4.7,4.0,a,Nottingham Forest,DEF,Defender,17,17.0,1353.0,46.0,1.0,1.0,2.0,1.0,9.79
-472,Murillo,Murillo Costa dos Santos,5.5,1.7,a,Nottingham Forest,DEF,Defender,17,16.0,1439.0,54.0,0.0,1.0,2.0,3.0,9.82
+445,Thiaw,Malick Thiaw,4.9,1.8,a,Newcastle United,DEF,Defender,18,17.0,1416.0,56.0,1.0,2.0,3.0,0.0,11.43
+447,Botman,Sven Botman,4.9,0.5,a,Newcastle United,DEF,Defender,18,11.0,665.0,30.0,1.0,0.0,1.0,0.0,6.12
+448,Burn,Dan Burn,4.8,0.8,s,Newcastle United,DEF,Defender,18,13.0,957.0,39.0,0.0,0.0,3.0,0.0,8.13
+454,Elanga,Anthony Elanga,5.9,2.0,a,Newcastle United,MID,Midfielder,18,13.0,681.0,37.0,2.0,1.0,2.0,4.0,6.27
+456,J.Ramsey,Jacob Ramsey,4.8,0.2,a,Newcastle United,MID,Midfielder,18,13.0,696.0,31.0,1.0,2.0,3.0,2.0,6.46
+458,Joelinton,Joelinton Cássio Apolinário de Lira,5.4,0.0,a,Newcastle United,MID,Midfielder,18,9.0,523.0,20.0,1.0,1.0,2.0,0.0,3.7
+465,Osula,William Osula,5.8,0.4,a,Newcastle United,FWD,Forward,18,13.0,679.0,31.0,1.0,2.0,3.0,3.0,5.34
+467,Sels,Matz Sels,4.9,1.2,a,Nottingham Forest,GKP,Goalkeeper,18,18.0,1620.0,41.0,0.0,0.0,2.0,0.0,8.37
+472,Murillo,Murillo Costa dos Santos,5.5,1.7,a,Nottingham Forest,DEF,Defender,18,17.0,1529.0,55.0,0.0,1.0,2.0,3.0,10.0
+474,Jair Cunha,Jair Paula da Cunha Filho,4.4,0.3,a,Nottingham Forest,DEF,Defender,18,16.0,1409.0,42.0,1.0,0.0,2.0,1.0,9.55
 476,O.Richards,Omar Richards,3.9,0.2,a,Nottingham Forest,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 479,Bindon,Tyler Bindon,4.0,0.1,u,Nottingham Forest,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-487,Dominguez,Nicolás Domínguez,4.7,0.0,d,Nottingham Forest,MID,Midfielder,11,2.0,74.0,4.0,0.0,0.0,1.0,0.0,0.85
-489,Yates,Ryan Yates,4.3,1.0,a,Nottingham Forest,MID,Midfielder,16,8.0,379.0,19.0,1.0,0.0,0.0,3.0,4.42
-491,Igor Jesus,Igor Jesus Maciel da Cruz,5.6,1.1,a,Nottingham Forest,FWD,Forward,17,12.0,573.0,25.0,2.0,0.0,1.0,2.0,4.46
+489,Yates,Ryan Yates,4.3,1.0,a,Nottingham Forest,MID,Midfielder,18,9.0,388.0,20.0,1.0,0.0,0.0,3.0,4.65
+491,Igor Jesus,Igor Jesus Maciel da Cruz,5.6,1.1,a,Nottingham Forest,FWD,Forward,18,13.0,646.0,27.0,2.0,0.0,1.0,2.0,4.82
 492,Awoniyi,Taiwo Awoniyi,5.3,0.2,i,Coventry City,FWD,Forward,11,9.0,487.0,21.0,2.0,0.0,0.0,3.0,3.96
 493,Kalimuendo,Arnaud Kalimuendo,5.3,0.0,a,Nottingham Forest,FWD,Forward,13,5.0,67.0,5.0,0.0,0.0,0.0,0.0,0.94
-496,Kinsky,Antonín Kinský,4.5,16.2,a,Tottenham Hotspur,GKP,Goalkeeper,17,17.0,1530.0,71.0,0.0,0.0,7.0,5.0,15.78
-504,Vuskovic,Luka Vušković,5.6,15.3,a,Brighton & Hove Albion,DEF,Defender,17,17.0,1470.0,103.0,1.0,2.0,11.0,8.0,18.39
+499,Pedro Porro,Pedro Porro Sauceda,5.3,5.0,a,Tottenham Hotspur,DEF,Defender,18,13.0,915.0,37.0,0.0,1.0,4.0,3.0,6.98
+502,Robertson,Andrew Robertson,4.3,2.9,a,Tottenham Hotspur,DEF,Defender,18,16.0,1090.0,61.0,0.0,4.0,4.0,5.0,14.19
+504,Vuskovic,Luka Vušković,5.7,15.6,a,Brighton & Hove Albion,DEF,Defender,18,18.0,1560.0,107.0,1.0,2.0,11.0,8.0,18.77
 509,Byfield,Jun'ai Byfield,4.0,0.1,a,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-512,Kudus,Mohammed Kudus,6.4,1.1,a,Tottenham Hotspur,MID,Midfielder,17,16.0,1092.0,53.0,1.0,4.0,6.0,5.0,8.28
-516,Bentancur,Rodrigo Bentancur,5.4,0.1,a,Tottenham Hotspur,MID,Midfielder,15,10.0,676.0,21.0,0.0,0.0,3.0,0.0,3.89
+512,Kudus,Mohammed Kudus,6.3,0.9,d,Tottenham Hotspur,MID,Midfielder,17,16.0,1092.0,53.0,1.0,4.0,6.0,5.0,8.41
+516,Bentancur,Rodrigo Bentancur,5.4,0.1,a,Tottenham Hotspur,MID,Midfielder,18,11.0,721.0,22.0,0.0,0.0,3.0,0.0,4.07
 517,Odobert,Wilson Odobert,5.5,0.0,i,Tottenham Hotspur,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-522,Gray,Archie Gray,4.8,0.2,a,Tottenham Hotspur,MID,Midfielder,17,15.0,974.0,38.0,1.0,0.0,3.0,0.0,7.92
+522,Gray,Archie Gray,4.8,0.2,a,Tottenham Hotspur,MID,Midfielder,18,16.0,1064.0,40.0,1.0,0.0,3.0,0.0,8.33
 524,Olusesi,Callum Olusesi,4.3,0.6,a,Tottenham Hotspur,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 528,Scarlett,Dane Scarlett,4.5,0.6,u,Tottenham Hotspur,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-532,Ballard,Daniel Ballard,4.7,0.7,a,Sunderland,DEF,Defender,17,6.0,458.0,15.0,0.0,0.0,1.0,0.0,3.19
-533,Mukiele,Nordi Mukiele,5.3,1.6,a,Sunderland,DEF,Defender,17,15.0,1310.0,66.0,1.0,1.0,5.0,3.0,12.45
-543,Diarra,Habib Diarra,5.3,0.0,a,Sunderland,MID,Midfielder,17,7.0,240.0,13.0,0.0,1.0,1.0,0.0,2.45
+532,Ballard,Daniel Ballard,4.7,0.7,a,Sunderland,DEF,Defender,18,7.0,477.0,16.0,0.0,0.0,1.0,0.0,3.4
+534,Hume,Trai Hume,4.2,4.2,a,Sunderland,DEF,Defender,18,17.0,1360.0,68.0,1.0,4.0,6.0,4.0,16.19
 546,Adingra,Simon Adingra,4.9,0.0,u,Sunderland,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 554,Van Oevelen,Kayne van Oevelen,4.5,0.0,u,Ipswich Town,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 555,Matthews,Remi Matthews,3.9,1.4,a,Crystal Palace,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-557,Tzolis,Christos Tzolis,6.0,3.8,a,Arsenal,MID,Midfielder,17,13.0,841.0,43.0,1.0,4.0,5.0,2.0,7.17
-558,Schlager,Xaver Schlager,4.9,0.1,d,Nottingham Forest,MID,Midfielder,17,17.0,1296.0,54.0,0.0,2.0,2.0,0.0,11.02
+557,Tzolis,Christos Tzolis,6.0,4.3,a,Arsenal,MID,Midfielder,18,14.0,924.0,53.0,2.0,4.0,5.0,5.0,8.83
+566,Silva,António João Pereira de Albuquerque Tavares da Silva,5.3,8.0,a,AFC Bournemouth,DEF,Defender,18,18.0,1620.0,85.0,1.0,0.0,6.0,7.0,16.04
 568,Barco,Valentín Barco,5.3,0.1,a,Chelsea,MID,Midfielder,17,8.0,142.0,10.0,0.0,1.0,0.0,0.0,1.89
-579,Araujo,Ronald Araujo,5.5,4.4,a,Liverpool,DEF,Defender,16,16.0,1109.0,64.0,0.0,0.0,7.0,3.0,11.64
-580,Charles,Shea Charles,4.9,0.1,a,Fulham,MID,Midfielder,16,16.0,1237.0,43.0,0.0,1.0,4.0,3.0,8.78
-581,Diomande,Ousmane Diomande,5.3,0.5,a,Nottingham Forest,DEF,Defender,17,10.0,793.0,26.0,0.0,0.0,1.0,0.0,4.91
-582,Madjo,Brian Madjo,5.3,0.2,a,Aston Villa,FWD,Forward,17,7.0,95.0,16.0,2.0,0.0,0.0,2.0,3.02
-589,Gourna-Douath,Lucas Gourna-Douath,4.9,0.0,s,Hull City,MID,Midfielder,17,11.0,702.0,29.0,1.0,1.0,4.0,2.0,5.92
+569,Gonzalo,Gonzalo García,5.5,1.9,a,Fulham,FWD,Forward,18,17.0,1032.0,30.0,1.0,0.0,6.0,0.0,5.45
+580,Charles,Shea Charles,4.9,0.1,a,Fulham,MID,Midfielder,18,17.0,1319.0,45.0,0.0,1.0,4.0,3.0,9.18
+582,Madjo,Brian Madjo,5.3,0.2,a,Aston Villa,FWD,Forward,18,8.0,104.0,17.0,2.0,0.0,0.0,2.0,3.21
+589,Gourna-Douath,Lucas Gourna-Douath,4.9,0.0,a,Hull City,MID,Midfielder,17,11.0,702.0,29.0,1.0,1.0,4.0,2.0,5.92
 590,Benda,Steven Benda,4.5,0.1,a,Nottingham Forest,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-597,Suzuki,Zion Suzuki,5.1,3.7,a,Aston Villa,GKP,Goalkeeper,17,16.0,1440.0,63.0,0.0,0.0,6.0,7.0,12.35
+597,Suzuki,Zion Suzuki,5.1,3.7,a,Aston Villa,GKP,Goalkeeper,18,17.0,1530.0,64.0,0.0,0.0,6.0,7.0,12.55
+598,Elvedi,Nico Elvedi,4.6,2.1,a,Leeds United,DEF,Defender,18,16.0,1376.0,75.0,1.0,1.0,6.0,3.0,16.3
 600,Osman,Ibrahim Osman,4.9,0.0,a,Brighton & Hove Albion,MID,Midfielder,16,6.0,56.0,6.0,0.0,0.0,0.0,0.0,1.22
-603,Lienou,Jayden Lienou,4.0,0.1,a,Leeds United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 604,Cresswell,Alfie Cresswell,4.4,0.1,a,Leeds United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 605,Yalcouyé,Malick Yalcouyé,4.2,1.2,i,Brighton & Hove Albion,MID,Midfielder,11,10.0,322.0,25.0,2.0,0.0,1.0,1.0,5.95
-612,Methalie,Dayann Méthalie,4.5,0.0,a,Sunderland,DEF,Defender,12,3.0,108.0,1.0,0.0,0.0,0.0,0.0,0.22
+612,Methalie,Dayann Méthalie,4.5,0.0,d,Sunderland,DEF,Defender,12,3.0,108.0,1.0,0.0,0.0,0.0,0.0,0.22
 619,Palacios,Exequiel Palacios,4.9,0.0,i,Ipswich Town,MID,Midfielder,12,12.0,868.0,34.0,0.0,0.0,0.0,0.0,6.94
-620,Diouf,El Hadji Malick Diouf,4.4,0.1,a,Brentford,DEF,Defender,16,13.0,297.0,13.0,0.0,0.0,0.0,0.0,2.95
+620,Diouf,El Hadji Malick Diouf,4.4,0.1,a,Brentford,DEF,Defender,17,14.0,306.0,14.0,0.0,0.0,0.0,0.0,3.18
 626,Zepa,Macaulay Zepa,4.3,0.3,a,Fulham,MID,Midfielder,16,3.0,82.0,4.0,0.0,0.0,0.0,0.0,0.93
-629,Zetterer,Michael Zetterer,4.0,0.6,a,Leeds United,GKP,Goalkeeper,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-630,Harwood-Bellis,Taylor Harwood-Bellis,4.5,0.1,a,Aston Villa,DEF,Defender,15,8.0,652.0,28.0,0.0,0.0,4.0,1.0,6.22
-631,Mbaye,Ibrahim Mbaye,6.0,0.1,a,Aston Villa,MID,Midfielder,15,14.0,361.0,28.0,1.0,2.0,1.0,1.0,4.67
-635,Larsson,Hugo Larsson,5.0,0.0,a,Fulham,MID,Midfielder,15,11.0,216.0,18.0,1.0,0.0,1.0,0.0,3.6
-638,Norton-Cuffy,Brooke Norton-Cuffy,3.9,0.4,s,Hull City,DEF,Defender,15,13.0,541.0,15.0,0.0,0.0,1.0,0.0,3.85
-644,Timber,Quinten Timber,4.9,0.0,i,Crystal Palace,MID,Midfielder,12,10.0,598.0,26.0,0.0,2.0,1.0,0.0,5.31
+627,Barcola,Bradley Barcola,7.9,1.9,d,Liverpool,MID,Midfielder,16,14.0,965.0,44.0,1.0,5.0,5.0,1.0,5.57
+629,Zetterer,Michael Zetterer,3.9,0.6,a,Leeds United,GKP,Goalkeeper,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+630,Harwood-Bellis,Taylor Harwood-Bellis,4.5,0.1,a,Aston Villa,DEF,Defender,16,9.0,742.0,27.0,0.0,0.0,4.0,1.0,6.0
+631,Mbaye,Ibrahim Mbaye,6.0,0.1,a,Aston Villa,MID,Midfielder,16,15.0,421.0,30.0,1.0,2.0,1.0,1.0,5.0
+633,Ahanor,Honest Ahanor,4.4,0.0,i,Crystal Palace,DEF,Defender,9,3.0,160.0,3.0,0.0,0.0,0.0,0.0,0.68
+635,Larsson,Hugo Larsson,5.0,0.0,a,Fulham,MID,Midfielder,16,12.0,223.0,19.0,1.0,0.0,1.0,0.0,3.8
 654,Graham,Braiden Graham,4.3,0.1,a,Everton,MID,Midfielder,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-25,Gyökeres,Viktor Gyökeres,6.9,2.7,a,Arsenal,FWD,Forward,17,13.0,338.0,17.0,0.0,1.0,2.0,0.0,2.46
-33,Mings,Tyrone Mings,4.4,0.3,a,Aston Villa,DEF,Defender,17,9.0,617.0,31.0,0.0,0.0,4.0,1.0,7.05
+25,Gyökeres,Viktor Gyökeres,6.9,2.7,a,Arsenal,FWD,Forward,18,14.0,351.0,18.0,0.0,1.0,2.0,0.0,2.61
 89,Henry,Rico Henry,4.3,0.1,i,Brentford,DEF,Defender,11,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.23
-94,Schade,Kevin Schade,5.7,6.0,a,Brentford,MID,Midfielder,17,17.0,1038.0,58.0,4.0,2.0,3.0,6.0,10.18
-152,Palestra,Marco Palestra,5.2,0.5,a,Chelsea,DEF,Defender,15,8.0,330.0,18.0,0.0,0.0,2.0,0.0,3.46
+94,Schade,Kevin Schade,5.7,5.7,a,Brentford,MID,Midfielder,18,18.0,1128.0,63.0,4.0,3.0,3.0,6.0,11.05
 196,Markelo,Jahnoah Markelo,5.0,0.0,u,Coventry City,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-285,McNair,Paddy McNair,3.9,0.1,a,Hull City,DEF,Defender,17,4.0,70.0,4.0,0.0,0.0,0.0,0.0,1.03
+214,Kamada,Daichi Kamada,5.0,0.4,s,Crystal Palace,MID,Midfielder,18,18.0,1578.0,60.0,1.0,4.0,1.0,3.0,12.0
+285,McNair,Paddy McNair,3.9,0.1,a,Hull City,DEF,Defender,18,5.0,160.0,4.0,0.0,0.0,0.0,0.0,1.03
 439,Šeško,Benjamin Sesko,6.8,0.9,i,Manchester United,FWD,Forward,11,4.0,76.0,8.0,1.0,0.0,0.0,0.0,1.18
-483,Ndoye,Dan Ndoye,5.4,0.5,a,Nottingham Forest,MID,Midfielder,17,16.0,945.0,54.0,4.0,1.0,2.0,5.0,10.0
-497,Dubravka,Martin Dubravka,3.8,12.8,i,Tottenham Hotspur,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+497,Dubravka,Martin Dubravka,3.8,12.1,i,Tottenham Hotspur,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 540,Masuaku,Arthur Masuaku,4.0,0.1,u,Sunderland,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-595,Gozo,Zavier Gozo,4.8,0.0,a,Crystal Palace,MID,Midfielder,17,4.0,39.0,4.0,0.0,0.0,0.0,0.0,0.83
+567,Horníček,Lukás Hornícek,5.0,1.1,a,Newcastle United,GKP,Goalkeeper,18,18.0,1620.0,59.0,0.0,0.0,4.0,4.0,11.8
+591,Enciso,Julio Enciso,5.5,0.7,a,Ipswich Town,MID,Midfielder,18,18.0,1402.0,56.0,2.0,3.0,0.0,6.0,10.18
+595,Gozo,Zavier Gozo,4.8,0.0,a,Crystal Palace,MID,Midfielder,18,5.0,50.0,5.0,0.0,0.0,0.0,0.0,1.04
 609,Shahar,Leo Shahar,4.0,0.1,u,Newcastle United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-613,Ahoka,Jules Ahoka,4.4,0.4,a,Sunderland,MID,Midfielder,16,9.0,741.0,31.0,0.0,0.0,4.0,0.0,7.05
 628,Allan,Allan Andrade Elias,6.0,0.0,a,Manchester City,MID,Midfielder,11,4.0,41.0,4.0,0.0,0.0,0.0,0.0,0.67
 80,Enes Ünal,Enes Ünal,5.5,0.0,u,AFC Bournemouth,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-340,Gelhardt,Joe Gelhardt,5.0,0.0,a,Hull City,MID,Midfielder,17,8.0,138.0,15.0,1.0,0.0,0.0,1.0,3.0
+340,Gelhardt,Joe Gelhardt,5.0,0.0,a,Hull City,MID,Midfielder,18,9.0,214.0,17.0,1.0,0.0,0.0,1.0,3.4
+542,E.Le Fée,Enzo Le Fée,5.6,1.5,a,Sunderland,MID,Midfielder,18,13.0,1040.0,51.0,3.0,1.0,4.0,5.0,9.11
 147,Tosin,Tosin Adarabioyo,4.3,0.1,i,Tottenham Hotspur,DEF,Defender,15,3.0,120.0,3.0,0.0,0.0,0.0,0.0,0.7
 264,Bobb,Oscar Bobb,5.4,0.2,i,Fulham,MID,Midfielder,11,11.0,805.0,41.0,1.0,1.0,7.0,4.0,7.59
 322,Al-Hamadi,Ali Al-Hamadi,5.0,0.0,u,Ipswich Town,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 146,B.Badiashile,Benoît Badiashile Mukinayi,4.5,0.0,u,Chelsea,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-40,Rogers,Morgan Rogers,8.1,43.2,a,Chelsea,MID,Midfielder,17,17.0,1510.0,81.0,6.0,3.0,3.0,6.0,10.0
-667,Wright,James Wright,4.0,0.4,a,Aston Villa,GKP,Goalkeeper,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-668,Tutierov,Tymur Tutierov,4.6,0.0,a,Sunderland,MID,Midfielder,11,5.0,224.0,11.0,0.0,1.0,1.0,0.0,2.39
+661,Balcombe,Ellery Balcombe,4.0,0.3,a,Brentford,GKP,Goalkeeper,13,1.0,90.0,6.0,0.0,0.0,1.0,0.0,1.5
+667,Wright,James Wright,4.0,0.3,a,Aston Villa,GKP,Goalkeeper,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+668,Tutierov,Tymur Tutierov,4.6,0.0,a,Sunderland,MID,Midfielder,12,6.0,314.0,13.0,0.0,1.0,1.0,0.0,2.83
 669,Sharman-Lowe,Teddy Sharman-Lowe,3.9,0.1,a,Chelsea,GKP,Goalkeeper,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 673,Browne,Alan Browne,4.5,0.0,i,Sunderland,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 676,G. Pickford,George Pickford,4.0,0.1,a,Everton,GKP,Goalkeeper,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -532,153 +534,155 @@
 682,Ndiaye,Talla Ndiaye,4.0,0.0,a,Liverpool,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 687,Mills,Callum Mills,4.5,0.0,a,Leeds United,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 690,Watson,Reggie Watson,4.5,0.0,a,Chelsea,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-1,Raya,David Raya Martín,6.2,42.6,a,Arsenal,GKP,Goalkeeper,17,17.0,1509.0,74.0,0.0,0.0,7.0,6.0,11.94
-8,Calafiori,Riccardo Calafiori,5.5,35.7,a,Arsenal,DEF,Defender,17,15.0,1088.0,65.0,1.0,3.0,6.0,3.0,11.82
+692,Robinson,Ben Robinson,4.0,0.0,a,Hull City,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+1,Raya,David Raya Martín,6.2,42.8,a,Arsenal,GKP,Goalkeeper,18,18.0,1599.0,76.0,0.0,0.0,7.0,6.0,12.26
+4,Gabriel,Gabriel dos Santos Magalhães,8.4,31.6,a,Arsenal,DEF,Defender,18,18.0,1620.0,89.0,2.0,1.0,7.0,7.0,10.6
+12,Saka,Bukayo Saka,9.4,4.4,i,Arsenal,MID,Midfielder,11,7.0,596.0,37.0,3.0,0.0,4.0,4.0,3.94
 17,Merino,Mikel Merino Zazón,5.6,0.3,a,Arsenal,MID,Midfielder,17,16.0,463.0,22.0,0.0,1.0,2.0,0.0,3.93
 22,Nwaneri,Ethan Nwaneri,5.4,0.0,u,Arsenal,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 24,Nelson,Reiss Nelson,5.5,0.0,u,Arsenal,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 27,G.Jesus,Gabriel Fernando de Jesus,5.9,0.1,u,Arsenal,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-28,Martinez,Emiliano Martínez Romero,4.9,3.3,a,Chelsea,GKP,Goalkeeper,17,13.0,1154.0,36.0,0.0,0.0,2.0,1.0,7.35
-31,Konsa,Ezri Konsa Ngoyo,4.5,15.5,a,Arsenal,DEF,Defender,16,13.0,1091.0,63.0,1.0,0.0,5.0,7.0,14.0
+28,Martinez,Emiliano Martínez Romero,4.9,3.3,a,Chelsea,GKP,Goalkeeper,18,14.0,1244.0,42.0,0.0,0.0,3.0,1.0,8.57
+31,Konsa,Ezri Konsa Ngoyo,4.4,13.8,a,Arsenal,DEF,Defender,18,14.0,1092.0,64.0,1.0,0.0,5.0,7.0,14.55
+37,Lindelöf,Victor Lindelöf,4.5,0.4,d,Aston Villa,DEF,Defender,15,14.0,1226.0,32.0,0.0,0.0,2.0,1.0,7.11
 39,Nedeljkovic,Kosta Nedeljkovic,4.0,0.1,u,Aston Villa,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-42,Guessand,Evann Guessand,5.3,0.0,a,Crystal Palace,MID,Midfielder,17,6.0,157.0,9.0,0.0,0.0,0.0,0.0,1.7
-43,Tielemans,Youri Tielemans,5.5,1.0,a,Manchester United,MID,Midfielder,17,16.0,1136.0,56.0,2.0,1.0,1.0,4.0,10.18
+42,Guessand,Evann Guessand,5.3,0.0,a,Crystal Palace,MID,Midfielder,18,7.0,176.0,10.0,0.0,0.0,0.0,0.0,1.89
+43,Tielemans,Youri Tielemans,5.5,1.1,a,Manchester United,MID,Midfielder,18,17.0,1221.0,59.0,2.0,1.0,2.0,4.0,10.73
 50,Burrowes,Bradley Burrowes,4.3,0.4,a,Aston Villa,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-75,Christie,Ryan Christie,5.0,0.0,a,AFC Bournemouth,MID,Midfielder,17,15.0,623.0,29.0,0.0,1.0,4.0,1.0,5.8
-85,Van den Berg,Sepp van den Berg,4.9,0.8,a,Brentford,DEF,Defender,17,11.0,948.0,49.0,0.0,0.0,5.0,5.0,10.0
-87,Ajer,Kristoffer Ajer,4.8,7.8,a,Brentford,DEF,Defender,17,16.0,1440.0,75.0,2.0,0.0,6.0,2.0,15.63
-97,Jensen,Mathias Jensen,5.4,0.1,a,Brentford,MID,Midfielder,17,13.0,445.0,24.0,0.0,2.0,2.0,0.0,4.44
-100,Carvalho,Fábio Freitas Gouveia Carvalho,5.0,0.0,a,Brentford,MID,Midfielder,15,6.0,25.0,17.0,2.0,1.0,0.0,0.0,3.4
-101,Henderson,Jordan Henderson,4.9,0.7,a,Chelsea,MID,Midfielder,17,10.0,773.0,34.0,2.0,1.0,1.0,3.0,6.94
-102,Yarmoliuk,Yehor Yarmoliuk,4.6,0.3,a,Brentford,MID,Midfielder,17,14.0,630.0,26.0,1.0,2.0,2.0,1.0,5.65
-104,Onyeka,Frank Onyeka,4.7,0.1,a,Coventry City,MID,Midfielder,16,11.0,518.0,17.0,0.0,0.0,1.0,0.0,3.62
-106,Thiago,Igor Thiago Nascimento Rodrigues,7.9,12.3,a,Brentford,FWD,Forward,17,14.0,1174.0,48.0,3.0,4.0,5.0,6.0,6.08
-107,Furo,Kaye Furo,4.4,0.4,d,Brentford,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+53,Manzambi,Johan Manzambi,6.4,12.8,a,Aston Villa,MID,Midfielder,18,15.0,1041.0,87.0,3.0,9.0,4.0,14.0,13.59
+67,Rayan,Rayan Vitor Simplício Rocha,6.3,1.5,a,AFC Bournemouth,MID,Midfielder,18,18.0,1436.0,48.0,1.0,0.0,6.0,0.0,7.62
+79,Evanilson,Francisco Evanilson de Lima Barbosa,6.5,17.5,a,AFC Bournemouth,FWD,Forward,18,18.0,1417.0,85.0,6.0,5.0,9.0,12.0,13.08
+82,Kelleher,Caoimhín Kelleher,5.0,5.9,a,Brentford,GKP,Goalkeeper,18,17.0,1470.0,66.0,0.0,0.0,6.0,5.0,13.2
+97,Jensen,Mathias Jensen,5.4,0.1,i,Brentford,MID,Midfielder,17,13.0,445.0,24.0,0.0,2.0,2.0,0.0,4.44
+100,Carvalho,Fábio Freitas Gouveia Carvalho,5.0,0.0,a,Brentford,MID,Midfielder,18,7.0,30.0,23.0,3.0,1.0,0.0,0.0,4.6
+101,Henderson,Jordan Henderson,4.9,0.7,a,Chelsea,MID,Midfielder,18,11.0,779.0,35.0,2.0,1.0,1.0,3.0,7.14
+102,Yarmoliuk,Yehor Yarmoliuk,4.6,0.3,a,Brentford,MID,Midfielder,18,15.0,711.0,28.0,1.0,2.0,2.0,1.0,6.09
+104,Onyeka,Frank Onyeka,4.7,0.1,s,Coventry City,MID,Midfielder,18,12.0,583.0,16.0,0.0,0.0,1.0,0.0,3.4
 108,Wilson,Callum Wilson,5.3,0.2,i,Brentford,FWD,Forward,13,9.0,199.0,20.0,2.0,0.0,1.0,3.0,3.77
+109,Verbruggen,Bart Verbruggen,5.0,29.1,a,Brighton & Hove Albion,GKP,Goalkeeper,18,18.0,1620.0,99.0,0.0,0.0,11.0,12.0,19.8
 118,Igor,Igor Julio dos Santos de Paulo,4.5,0.0,u,Brighton & Hove Albion,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+123,Hinshelwood,Jack Hinshelwood,5.8,0.9,a,Brighton & Hove Albion,MID,Midfielder,18,12.0,571.0,52.0,5.0,0.0,4.0,6.0,8.97
+129,Ayari,Yasin Ayari,5.2,1.3,a,Brighton & Hove Albion,MID,Midfielder,18,17.0,1072.0,64.0,4.0,1.0,9.0,4.0,12.31
 135,Yohanna,Zadok Yohanna,4.7,0.0,i,Brighton & Hove Albion,MID,Midfielder,11,1.0,12.0,1.0,0.0,0.0,0.0,0.0,0.21
 140,Sánchez,Robert Lynch Sánchez,4.9,0.5,u,Chelsea,GKP,Goalkeeper,11,1.0,90.0,2.0,0.0,0.0,0.0,0.0,0.41
 150,M.Sarr,Mamadou Sarr,4.5,0.0,u,Chelsea,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-151,Acheampong,Josh Acheampong,4.5,0.7,a,Chelsea,DEF,Defender,17,15.0,1125.0,42.0,0.0,1.0,3.0,3.0,9.33
-156,Neto,Pedro Lomba Neto,6.6,5.9,a,Chelsea,MID,Midfielder,17,17.0,1296.0,75.0,3.0,6.0,3.0,9.0,11.36
+151,Acheampong,Josh Acheampong,4.5,0.7,a,Chelsea,DEF,Defender,18,16.0,1144.0,43.0,0.0,1.0,3.0,3.0,9.56
+156,Neto,Pedro Lomba Neto,6.6,5.4,a,Chelsea,MID,Midfielder,18,18.0,1379.0,78.0,3.0,6.0,4.0,9.0,11.82
 160,Garnacho,Alejandro Garnacho Ferreyra,5.6,0.2,a,Aston Villa,MID,Midfielder,11,4.0,34.0,4.0,0.0,0.0,0.0,0.0,0.71
+162,Andrey Santos,Andrey Nascimento dos Santos,4.6,0.4,s,Manchester United,MID,Midfielder,18,13.0,672.0,23.0,0.0,0.0,1.0,0.0,5.0
 163,D.Essugo,Dário Luís Essugo,4.5,0.1,u,Chelsea,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-165,João Pedro,João Pedro Junqueira de Jesus,7.7,33.9,d,Chelsea,FWD,Forward,17,8.0,614.0,65.0,8.0,3.0,2.0,12.0,8.44
-166,N.Jackson,Nicolas Jackson,7.0,29.7,a,Aston Villa,FWD,Forward,17,16.0,1261.0,92.0,10.0,2.0,6.0,18.0,13.14
-167,Delap,Liam Delap,5.3,2.3,a,Nottingham Forest,FWD,Forward,17,15.0,1150.0,56.0,5.0,2.0,2.0,8.0,10.57
-182,Amenda,Aurèle Amenda,3.8,0.4,a,Coventry City,DEF,Defender,17,6.0,497.0,7.0,0.0,0.0,0.0,0.0,1.84
-185,Sakamoto,Tatsuhiro Sakamoto,4.8,0.1,a,Coventry City,MID,Midfielder,17,13.0,919.0,40.0,3.0,0.0,1.0,2.0,8.33
+166,N.Jackson,Nicolas Jackson,7.0,29.0,a,Aston Villa,FWD,Forward,18,17.0,1341.0,94.0,10.0,2.0,6.0,18.0,13.43
+185,Sakamoto,Tatsuhiro Sakamoto,4.8,0.1,a,Coventry City,MID,Midfielder,18,14.0,1009.0,42.0,3.0,0.0,1.0,2.0,8.75
 189,Shepherd,George Shepherd,4.2,0.2,a,Coventry City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-202,Richards,Chris Richards,4.8,0.5,a,Crystal Palace,DEF,Defender,17,17.0,1530.0,44.0,0.0,0.0,1.0,0.0,9.17
+202,Richards,Chris Richards,4.8,0.5,a,Crystal Palace,DEF,Defender,18,18.0,1620.0,46.0,0.0,0.0,1.0,0.0,9.58
 207,Mingueza,Oscar Mingueza,4.2,0.0,a,Crystal Palace,DEF,Defender,16,8.0,482.0,14.0,0.0,0.0,1.0,0.0,3.33
-211,Yeremy,Yéremy Pino Santos,5.5,0.5,a,Crystal Palace,MID,Midfielder,17,16.0,1160.0,67.0,3.0,5.0,3.0,8.0,12.18
-226,Pickford,Jordan Pickford,5.5,7.5,a,Everton,GKP,Goalkeeper,17,17.0,1530.0,50.0,0.0,0.0,4.0,2.0,9.09
+211,Yeremy,Yéremy Pino Santos,5.5,0.5,a,Crystal Palace,MID,Midfielder,18,17.0,1250.0,69.0,3.0,5.0,3.0,8.0,12.55
+223,Mateta,Jean-Philippe Mateta,6.3,1.5,i,Crystal Palace,FWD,Forward,16,8.0,489.0,38.0,5.0,0.0,2.0,7.0,6.03
 248,Beto,Norberto Bercique Gomes Betuncal,5.4,0.4,u,Everton,FWD,Forward,11,2.0,31.0,2.0,0.0,0.0,0.0,0.0,0.37
-249,Barry,Thierno Barry,5.7,10.5,a,Everton,FWD,Forward,17,17.0,1422.0,78.0,7.0,2.0,4.0,10.0,13.68
-260,Wilson,Harry Wilson,6.1,1.0,a,Leeds United,MID,Midfielder,17,15.0,642.0,29.0,0.0,2.0,4.0,0.0,4.75
-262,Smith Rowe,Emile Smith Rowe,5.2,0.1,a,Fulham,MID,Midfielder,11,4.0,41.0,3.0,0.0,0.0,0.0,0.0,0.58
-266,Cairney,Tom Cairney,4.9,0.0,a,Fulham,MID,Midfielder,17,10.0,204.0,9.0,0.0,0.0,0.0,0.0,1.84
-271,Muniz,Rodrigo Muniz Carvalho,5.3,0.9,a,Fulham,FWD,Forward,17,15.0,676.0,45.0,4.0,1.0,1.0,7.0,8.49
+259,Diop,Issa Diop,3.8,8.0,a,Ipswich Town,DEF,Defender,18,18.0,1575.0,37.0,0.0,0.0,1.0,0.0,9.74
+260,Wilson,Harry Wilson,6.1,1.0,a,Leeds United,MID,Midfielder,18,16.0,671.0,33.0,0.0,3.0,4.0,0.0,5.41
+262,Smith Rowe,Emile Smith Rowe,5.2,0.1,a,Fulham,MID,Midfielder,18,5.0,48.0,4.0,0.0,0.0,0.0,0.0,0.77
+266,Cairney,Tom Cairney,4.9,0.0,a,Fulham,MID,Midfielder,18,11.0,282.0,11.0,0.0,0.0,0.0,0.0,2.24
+267,Lukić,Saša Lukić,4.9,0.1,d,Ipswich Town,MID,Midfielder,18,13.0,1037.0,31.0,0.0,1.0,1.0,0.0,6.33
 273,Phillips,Dillon Phillips,3.9,1.1,a,Hull City,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-277,Egan,John Egan,3.9,5.2,a,Hull City,DEF,Defender,17,15.0,1284.0,61.0,1.0,0.0,5.0,1.0,15.64
-278,Hughes,Charlie Hughes,3.9,0.1,a,Hull City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+278,Hughes,Charlie Hughes,3.9,0.1,a,Hull City,DEF,Defender,18,1.0,45.0,0.0,0.0,0.0,0.0,0.0,0.0
 281,Drameh,Cody Drameh,4.0,0.0,u,Hull City,DEF,Defender,11,2.0,65.0,2.0,0.0,0.0,0.0,0.0,0.5
 284,McCarthy,Cathal McCarthy,4.0,0.1,a,Hull City,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-290,Slater,Regan Slater,4.5,3.6,a,Hull City,MID,Midfielder,17,17.0,1476.0,51.0,1.0,2.0,7.0,2.0,11.33
-301,Palmer,Alex Palmer,3.8,2.9,a,Ipswich Town,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+290,Slater,Regan Slater,4.5,3.6,a,Hull City,MID,Midfielder,18,18.0,1566.0,53.0,1.0,2.0,7.0,2.0,11.78
 306,Greaves,Jacob Greaves,3.8,1.1,a,Ipswich Town,DEF,Defender,17,10.0,727.0,9.0,0.0,0.0,0.0,0.0,2.37
 307,Johnson,Ben Johnson,4.0,0.0,u,Ipswich Town,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+316,Emersonn,Emersonn Correia da Silva,5.2,2.0,a,Ipswich Town,FWD,Forward,18,16.0,964.0,46.0,3.0,1.0,0.0,6.0,8.85
 325,Darlow,Karl Darlow,4.4,0.0,a,Manchester United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-329,Rodon,Joe Rodon,4.2,0.4,a,Leeds United,DEF,Defender,13,5.0,218.0,10.0,0.0,0.0,1.0,0.0,2.38
-330,Bogle,Jayden Bogle,4.9,12.5,a,Leeds United,DEF,Defender,17,16.0,1345.0,85.0,2.0,1.0,9.0,8.0,17.35
-336,Okafor,Noah Okafor,5.6,0.6,a,Leeds United,MID,Midfielder,17,14.0,763.0,49.0,4.0,0.0,4.0,4.0,8.75
-346,Calvert-Lewin,Dominic Calvert-Lewin,6.5,30.4,a,Leeds United,FWD,Forward,17,17.0,1479.0,85.0,9.0,2.0,8.0,14.0,13.08
-357,Frimpong,Jeremie Frimpong,5.1,1.1,a,Liverpool,DEF,Defender,17,11.0,381.0,9.0,0.0,0.0,0.0,0.0,1.76
-359,Gomez,Joe Gomez,4.9,0.1,a,Liverpool,DEF,Defender,17,8.0,197.0,15.0,0.0,0.0,1.0,0.0,3.06
+329,Rodon,Joe Rodon,4.2,0.4,a,Leeds United,DEF,Defender,18,6.0,308.0,16.0,0.0,0.0,2.0,0.0,3.81
+335,Stach,Anton Stach,5.9,1.3,a,Leeds United,MID,Midfielder,18,15.0,828.0,52.0,3.0,0.0,3.0,6.0,8.81
+350,A.Becker,Alisson Becker,5.5,5.0,a,Liverpool,GKP,Goalkeeper,18,18.0,1620.0,71.0,0.0,0.0,6.0,5.0,12.91
+357,Frimpong,Jeremie Frimpong,5.1,1.1,a,Liverpool,DEF,Defender,18,12.0,426.0,9.0,0.0,0.0,0.0,0.0,1.76
+359,Gomez,Joe Gomez,4.9,0.1,a,Liverpool,DEF,Defender,18,9.0,218.0,16.0,0.0,0.0,1.0,0.0,3.27
 361,Lucky,Wellity Lucky,3.9,0.1,a,Liverpool,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-368,Szoboszlai,Dominik Szoboszlai,6.9,16.2,a,Liverpool,MID,Midfielder,17,15.0,1188.0,67.0,3.0,2.0,6.0,9.0,9.71
-369,Ngumoha,Rio Ngumoha,5.7,0.7,a,Liverpool,MID,Midfielder,17,15.0,516.0,30.0,1.0,1.0,1.0,2.0,5.26
+369,Ngumoha,Rio Ngumoha,5.7,0.7,a,Liverpool,MID,Midfielder,18,16.0,561.0,34.0,1.0,2.0,1.0,2.0,5.96
 371,Gravenberch,Ryan Gravenberch,5.8,0.7,i,Liverpool,MID,Midfielder,11,7.0,341.0,11.0,0.0,1.0,1.0,0.0,1.9
-381,Koumas,Lewis Koumas,4.8,0.0,a,Liverpool,MID,Midfielder,17,14.0,186.0,15.0,0.0,0.0,0.0,0.0,3.13
-384,Donnarumma,Gianluigi Donnarumma,5.3,6.0,a,Manchester City,GKP,Goalkeeper,17,17.0,1530.0,52.0,0.0,0.0,4.0,1.0,9.81
-387,O'Reilly,Nico O'Reilly,6.1,7.2,a,Manchester City,DEF,Defender,17,14.0,581.0,32.0,0.0,1.0,2.0,2.0,5.25
-393,Khusanov,Abdukodir Khusanov,5.3,1.2,a,Manchester City,DEF,Defender,17,13.0,1092.0,36.0,0.0,0.0,2.0,0.0,6.79
+379,Isak,Alexander Isak,9.0,17.8,a,Liverpool,FWD,Forward,18,17.0,1403.0,80.0,7.0,1.0,7.0,16.0,8.89
+381,Koumas,Lewis Koumas,4.8,0.0,a,Liverpool,MID,Midfielder,18,15.0,191.0,21.0,1.0,0.0,0.0,0.0,4.38
+387,O'Reilly,Nico O'Reilly,6.1,7.2,a,Manchester City,DEF,Defender,18,15.0,671.0,38.0,0.0,1.0,3.0,2.0,6.23
+393,Khusanov,Abdukodir Khusanov,5.3,1.2,a,Manchester City,DEF,Defender,18,14.0,1118.0,37.0,0.0,0.0,2.0,0.0,6.98
 404,Reijnders,Tijjani Reijnders,6.0,0.0,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 407,Echeverri,Claudio Echeverri,4.9,0.0,u,Manchester City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 413,Bayindir,Altay Bayındır,4.5,0.0,u,Manchester United,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-418,Maguire,Harry Maguire,4.5,3.8,a,Manchester United,DEF,Defender,17,16.0,1359.0,30.0,0.0,2.0,1.0,0.0,6.67
+415,Dorgu,Patrick Dorgu,5.7,0.3,a,Manchester United,MID,Midfielder,18,14.0,624.0,35.0,1.0,2.0,2.0,2.0,6.14
 419,Martinez,Lisandro Martínez,4.8,0.8,d,Manchester United,DEF,Defender,13,11.0,791.0,10.0,0.0,0.0,0.0,0.0,2.08
-432,Mainoo,Kobbie Mainoo,5.5,1.0,a,Manchester United,MID,Midfielder,17,14.0,1027.0,49.0,0.0,1.0,1.0,3.0,8.91
+432,Mainoo,Kobbie Mainoo,5.5,1.0,a,Manchester United,MID,Midfielder,18,15.0,1117.0,54.0,0.0,1.0,2.0,3.0,9.82
 433,Ugarte,Manuel Ugarte Ribeiro,5.0,0.0,i,Manchester United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 434,J.Fletcher,Jack Fletcher,4.8,0.0,a,Manchester United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 436,Collyer,Toby Collyer,5.0,0.0,u,Manchester United,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-454,Elanga,Anthony Elanga,5.9,2.1,a,Newcastle United,MID,Midfielder,17,12.0,653.0,36.0,2.0,1.0,2.0,4.0,6.1
+457,J.Murphy,Jacob Murphy,5.9,0.3,a,Newcastle United,MID,Midfielder,18,17.0,836.0,52.0,2.0,4.0,2.0,7.0,8.81
 470,Morato,Felipe Rodrigues da Silva,5.0,0.0,u,Nottingham Forest,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-474,Jair Cunha,Jair Paula da Cunha Filho,4.4,0.3,d,Nottingham Forest,DEF,Defender,17,15.0,1319.0,41.0,1.0,0.0,2.0,1.0,9.32
 475,Savona,Nicolò Savona,4.5,0.0,i,Nottingham Forest,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-495,Austin,Brandon Austin,4.0,0.8,a,Tottenham Hotspur,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-498,Senesi,Marcos Senesi Barón,5.6,2.6,a,Tottenham Hotspur,DEF,Defender,15,5.0,358.0,14.0,0.0,0.0,1.0,0.0,2.5
-502,Robertson,Andrew Robertson,4.3,3.0,a,Tottenham Hotspur,DEF,Defender,16,15.0,1012.0,59.0,0.0,4.0,4.0,5.0,13.72
-503,Van de Ven,Micky van de Ven,5.0,3.6,a,Tottenham Hotspur,DEF,Defender,17,15.0,1276.0,50.0,0.0,0.0,6.0,3.0,10.0
-508,Davies,Ben Davies,3.8,0.9,a,Tottenham Hotspur,DEF,Defender,11,2.0,22.0,8.0,1.0,0.0,0.0,0.0,2.11
+487,Dominguez,Nicolás Domínguez,4.7,0.0,a,Nottingham Forest,MID,Midfielder,11,2.0,74.0,4.0,0.0,0.0,1.0,0.0,0.85
+490,Wood,Chris Wood,5.6,0.6,a,Nottingham Forest,FWD,Forward,15,13.0,204.0,13.0,0.0,0.0,0.0,0.0,2.32
+503,Van de Ven,Micky van de Ven,5.0,3.6,a,Tottenham Hotspur,DEF,Defender,18,16.0,1366.0,52.0,0.0,0.0,6.0,3.0,10.4
+508,Davies,Ben Davies,3.8,1.0,a,Tottenham Hotspur,DEF,Defender,11,2.0,22.0,8.0,1.0,0.0,0.0,0.0,2.11
 513,Xavi,Xavi Simons,5.9,0.0,i,Tottenham Hotspur,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-520,Bergvall,Lucas Bergvall,5.3,0.1,a,Tottenham Hotspur,MID,Midfielder,17,9.0,250.0,17.0,1.0,0.0,1.0,1.0,3.21
-534,Hume,Trai Hume,4.2,3.4,a,Sunderland,DEF,Defender,17,16.0,1270.0,67.0,1.0,4.0,6.0,4.0,15.95
+515,Maddison,James Maddison,6.3,2.0,a,Tottenham Hotspur,MID,Midfielder,18,13.0,655.0,55.0,5.0,0.0,4.0,9.0,8.73
+520,Bergvall,Lucas Bergvall,5.3,0.1,a,Tottenham Hotspur,MID,Midfielder,18,10.0,322.0,19.0,1.0,0.0,1.0,1.0,3.58
+521,Kulusevski,Dejan Kulusevski,6.4,0.0,a,Tottenham Hotspur,MID,Midfielder,17,10.0,83.0,10.0,0.0,0.0,0.0,0.0,1.56
+535,Alderete,Omar Alderete,4.7,0.1,d,Sunderland,DEF,Defender,11,4.0,209.0,1.0,0.0,0.0,0.0,0.0,0.21
 538,Hjelde,Leo Fuhr Hjelde,4.0,0.0,u,Sunderland,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+545,Sadiki,Noah Sadiki,4.7,0.3,a,Sunderland,MID,Midfielder,18,17.0,1402.0,51.0,1.0,0.0,6.0,3.0,10.85
 547,Mundle,Romaine Mundle,4.8,0.0,i,Sunderland,MID,Midfielder,11,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.21
-551,N.Angulo,Nilson Angulo,4.9,0.1,s,Sunderland,MID,Midfielder,17,16.0,847.0,40.0,2.0,1.0,3.0,3.0,8.16
+558,Schlager,Xaver Schlager,4.9,0.1,a,Nottingham Forest,MID,Midfielder,18,18.0,1315.0,55.0,0.0,2.0,2.0,0.0,11.22
 563,Morita,Hidemasa Morita,4.9,0.0,i,Hull City,MID,Midfielder,11,5.0,106.0,5.0,0.0,0.0,0.0,0.0,1.02
-565,M.Sangaré,Mamadou Sangaré,5.2,4.4,a,Brentford,MID,Midfielder,17,17.0,1024.0,48.0,0.0,2.0,4.0,3.0,9.23
-569,Gonzalo,Gonzalo García,5.6,2.0,a,Fulham,FWD,Forward,17,16.0,1021.0,29.0,1.0,0.0,6.0,0.0,5.18
-572,Tzolakis,Konstantinos Tzolakis,4.7,15.2,a,Hull City,GKP,Goalkeeper,17,17.0,1530.0,88.0,0.0,0.0,6.0,15.0,18.72
-574,Hjertø-Dahl,Jens Hjertø-Dahl,4.7,0.0,a,Hull City,MID,Midfielder,17,5.0,86.0,5.0,0.0,0.0,0.0,0.0,1.06
+572,Tzolakis,Konstantinos Tzolakis,4.8,15.3,a,Hull City,GKP,Goalkeeper,18,18.0,1620.0,88.0,0.0,0.0,6.0,15.0,18.33
+574,Hjertø-Dahl,Jens Hjertø-Dahl,4.7,0.0,a,Hull City,MID,Midfielder,18,6.0,118.0,6.0,0.0,0.0,0.0,0.0,1.28
+575,Yirenkyi,Caleb Yirenkyi,4.6,0.1,a,Coventry City,MID,Midfielder,17,13.0,725.0,20.0,0.0,0.0,3.0,0.0,4.35
 576,Stroud,Elliot Stroud,4.8,0.1,i,Hull City,MID,Midfielder,13,11.0,700.0,24.0,0.0,1.0,3.0,0.0,5.0
-588,Khalaili,Anan Khalaili,4.9,0.2,a,Crystal Palace,DEF,Defender,17,17.0,994.0,30.0,1.0,0.0,1.0,0.0,6.12
-596,Ruggeri,Matteo Ruggeri,4.3,0.0,a,Aston Villa,DEF,Defender,17,5.0,159.0,7.0,0.0,0.0,0.0,0.0,1.63
+588,Khalaili,Anan Khalaili,4.9,0.2,a,Crystal Palace,DEF,Defender,18,18.0,1072.0,32.0,1.0,0.0,1.0,0.0,6.53
+593,Dedić,Amar Dedic,4.2,0.7,a,Newcastle United,DEF,Defender,17,13.0,811.0,31.0,0.0,2.0,2.0,4.0,7.38
+596,Ruggeri,Matteo Ruggeri,4.3,0.0,a,Aston Villa,DEF,Defender,18,6.0,168.0,7.0,0.0,0.0,0.0,0.0,1.63
+603,Lienou,Jayden Lienou,3.9,0.1,a,Leeds United,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 607,Lynch,Luka Lynch,4.5,0.0,u,Aston Villa,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-617,Cho,Mohamed-Ali Cho,5.0,0.0,a,Hull City,MID,Midfielder,16,13.0,348.0,20.0,1.0,0.0,1.0,0.0,4.0
-632,Ansah,Ilyas Ansah,4.9,0.1,a,Hull City,FWD,Forward,15,5.0,175.0,12.0,1.0,0.0,0.0,2.0,2.45
-639,Andrés,José María Andrés Baixauli,5.5,0.1,a,Brighton & Hove Albion,MID,Midfielder,15,13.0,980.0,38.0,1.0,2.0,8.0,0.0,6.91
+617,Cho,Mohamed-Ali Cho,5.0,0.0,a,Hull City,MID,Midfielder,17,14.0,393.0,21.0,1.0,0.0,1.0,0.0,4.2
+632,Ansah,Ilyas Ansah,4.9,0.1,a,Hull City,FWD,Forward,16,6.0,220.0,13.0,1.0,0.0,0.0,2.0,2.65
+634,Fernandez-Pardo,Matias Fernandez-Pardo,5.8,0.7,a,Newcastle United,FWD,Forward,16,11.0,649.0,33.0,3.0,0.0,1.0,4.0,5.69
+638,Norton-Cuffy,Brooke Norton-Cuffy,3.9,0.3,a,Hull City,DEF,Defender,15,13.0,541.0,15.0,0.0,0.0,1.0,0.0,3.85
+639,Andrés,José María Andrés Baixauli,5.5,0.1,a,Brighton & Hove Albion,MID,Midfielder,16,14.0,1070.0,40.0,1.0,2.0,8.0,0.0,7.27
 640,Flemming,Zian Flemming,5.4,0.1,a,Ipswich Town,FWD,Forward,15,15.0,466.0,24.0,2.0,0.0,1.0,0.0,4.44
 646,Fofana,Malick Fofana,5.3,0.0,a,Sunderland,MID,Midfielder,13,7.0,195.0,7.0,0.0,0.0,0.0,0.0,1.32
-647,Osorio,Darío Osorio,5.4,0.2,a,Crystal Palace,MID,Midfielder,15,10.0,365.0,42.0,2.0,5.0,2.0,5.0,7.78
+647,Osorio,Darío Osorio,5.4,0.2,a,Crystal Palace,MID,Midfielder,16,11.0,435.0,45.0,2.0,5.0,3.0,5.0,8.33
 652,Azeez,Femi Azeez,5.5,0.0,a,Brighton & Hove Albion,MID,Midfielder,11,1.0,11.0,1.0,0.0,0.0,0.0,0.0,0.18
-10,White,Benjamin White,5.2,4.0,a,Arsenal,DEF,Defender,17,11.0,811.0,60.0,0.0,5.0,5.0,7.0,11.54
+10,White,Benjamin White,5.2,4.2,a,Arsenal,DEF,Defender,17,11.0,811.0,60.0,0.0,5.0,5.0,7.0,11.54
 29,M.Bizot,Marco Bizot,4.4,0.1,a,Aston Villa,GKP,Goalkeeper,11,1.0,90.0,1.0,0.0,0.0,0.0,0.0,0.23
-127,Gomez,Diego Gómez Amarilla,5.1,7.1,a,Brighton & Hove Albion,MID,Midfielder,17,17.0,1414.0,91.0,4.0,5.0,12.0,5.0,17.84
-186,Mason-Clark,Ephron Mason-Clark,5.2,0.1,a,Coventry City,MID,Midfielder,17,11.0,407.0,19.0,1.0,0.0,1.0,0.0,3.65
+88,Kayode,Michael Kayode,4.6,7.9,a,Brentford,DEF,Defender,18,18.0,1461.0,66.0,1.0,1.0,7.0,1.0,14.35
+113,F.Kadıoğlu,Ferdi Kadıoğlu,4.3,1.5,a,Brighton & Hove Albion,DEF,Defender,18,15.0,1081.0,64.0,0.0,0.0,8.0,3.0,14.88
+152,Palestra,Marco Palestra,5.2,0.5,i,Chelsea,DEF,Defender,15,8.0,330.0,18.0,0.0,0.0,2.0,0.0,3.46
+186,Mason-Clark,Ephron Mason-Clark,5.2,0.1,a,Coventry City,MID,Midfielder,18,12.0,416.0,20.0,1.0,0.0,1.0,0.0,3.85
 193,Wright,Haji Wright,5.3,0.0,i,Coventry City,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 197,Bassette,Norman Bassette,4.5,0.0,u,Coventry City,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 219,J.Rak-Sakyi,Jesurun Rak-Sakyi,4.9,0.0,u,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-261,Iwobi,Alex Iwobi,5.4,0.9,a,Fulham,MID,Midfielder,17,17.0,1277.0,53.0,1.0,1.0,6.0,7.0,9.81
+261,Iwobi,Alex Iwobi,5.3,0.8,a,Fulham,MID,Midfielder,18,18.0,1359.0,55.0,1.0,1.0,6.0,7.0,10.38
 292,Ömür,Abdülkadir Ömür,4.8,0.0,a,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 299,Burstow,Mason Burstow,4.5,0.0,u,Hull City,FWD,Forward,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 308,Furlong,Darnell Furlong,3.8,0.4,i,Ipswich Town,DEF,Defender,11,2.0,107.0,2.0,0.0,0.0,0.0,0.0,0.53
-362,Jacquet,Jeremy Jacquet,5.3,9.4,a,Liverpool,DEF,Defender,17,17.0,1492.0,72.0,0.0,0.0,6.0,3.0,13.58
-372,Mac Allister,Alexis Mac Allister,5.4,1.2,a,Liverpool,MID,Midfielder,17,16.0,1187.0,50.0,2.0,1.0,4.0,3.0,9.26
+372,Mac Allister,Alexis Mac Allister,5.4,1.4,a,Liverpool,MID,Midfielder,18,17.0,1277.0,56.0,3.0,1.0,4.0,3.0,10.37
 477,Abbott,Zach Abbott,4.0,0.1,u,Nottingham Forest,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-488,I.Sangaré,Ibrahim Sangaré,4.6,0.3,a,Nottingham Forest,MID,Midfielder,17,12.0,411.0,20.0,0.0,1.0,0.0,2.0,4.35
+488,I.Sangaré,Ibrahim Sangaré,4.6,0.3,a,Nottingham Forest,MID,Midfielder,18,13.0,481.0,22.0,0.0,1.0,0.0,2.0,4.78
 494,Vicario,Guglielmo Vicario,4.5,0.1,u,Tottenham Hotspur,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-501,Danso,Kevin Danso,5.0,0.2,a,Sunderland,DEF,Defender,17,10.0,826.0,27.0,1.0,0.0,2.0,0.0,5.4
+501,Danso,Kevin Danso,5.0,0.2,a,Sunderland,DEF,Defender,18,11.0,916.0,28.0,1.0,0.0,2.0,0.0,5.6
 507,Phillips,Ashley Phillips,4.5,0.0,u,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 511,Souza,João Victor de Souza Menezes,4.0,0.1,u,Tottenham Hotspur,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-606,Rowe,Triston Rowe,4.0,0.1,a,Aston Villa,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 611,Wan-Bissaka,Aaron Wan-Bissaka,4.5,0.2,a,Aston Villa,DEF,Defender,16,9.0,389.0,23.0,0.0,0.0,2.0,2.0,5.11
 623,Bentley,Dan Bentley,3.9,0.8,a,Coventry City,GKP,Goalkeeper,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-642,Thomas,Sorba Thomas,5.5,0.1,a,Hull City,MID,Midfielder,15,12.0,755.0,36.0,1.0,2.0,3.0,4.0,6.55
+642,Thomas,Sorba Thomas,5.5,0.1,a,Hull City,MID,Midfielder,16,13.0,800.0,36.0,1.0,2.0,3.0,4.0,6.55
 215,Devenny,Justin Devenny,5.0,0.0,u,Crystal Palace,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-242,George,Tyrique George,5.5,0.3,a,Everton,MID,Midfielder,17,17.0,867.0,38.0,1.0,1.0,3.0,3.0,6.91
 294,Zambrano,Óscar Zambrano,4.4,0.1,a,Hull City,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-339,Longstaff,Sean Longstaff,4.8,0.3,a,Leeds United,MID,Midfielder,17,13.0,672.0,37.0,2.0,1.0,5.0,3.0,7.71
-363,Leoni,Giovanni Leoni,3.9,0.0,a,Liverpool,DEF,Defender,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+363,Leoni,Giovanni Leoni,3.9,0.0,a,Liverpool,DEF,Defender,18,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.26
 373,C.Jones,Curtis Jones,5.5,0.0,u,Liverpool,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 446,Schär,Fabian Schär,4.8,0.2,a,Newcastle United,DEF,Defender,17,6.0,228.0,13.0,0.0,0.0,1.0,0.0,2.71
 643,Chilwell,Ben Chilwell,4.3,0.2,i,Crystal Palace,DEF,Defender,14,6.0,314.0,16.0,1.0,0.0,1.0,0.0,3.72
 252,McNally,Alfie McNally,4.0,0.1,u,Fulham,GKP,Goalkeeper,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 484,Hutchinson,Omari Hutchinson,5.4,0.1,u,Nottingham Forest,MID,Midfielder,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-258,Castagne,Timothy Castagne,4.5,0.8,a,Fulham,DEF,Defender,17,14.0,1007.0,51.0,0.0,2.0,5.0,4.0,11.33
-655,Gboho,Yann Gboho,5.5,0.0,a,Coventry City,MID,Midfielder,14,9.0,460.0,21.0,1.0,0.0,1.0,1.0,3.82
-656,Mfuni,Stephen Mfuni,4.0,0.2,a,Coventry City,DEF,Defender,14,12.0,937.0,39.0,1.0,0.0,2.0,1.0,9.75
+40,Rogers,Morgan Rogers,8.2,44.8,a,Chelsea,MID,Midfielder,18,18.0,1600.0,97.0,7.0,5.0,4.0,8.0,11.83
+655,Gboho,Yann Gboho,5.5,0.0,a,Coventry City,MID,Midfielder,15,10.0,525.0,23.0,1.0,0.0,1.0,1.0,4.18
+656,Mfuni,Stephen Mfuni,4.0,0.2,a,Coventry City,DEF,Defender,15,13.0,1027.0,39.0,1.0,0.0,2.0,1.0,9.75
 657,Nunes,Gustavo Nunes Fernandes Gomes,4.5,0.0,a,Brentford,MID,Midfielder,14,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.22
 666,Thompson,Kyran Thompson,4.5,0.0,a,Newcastle United,MID,Midfielder,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 665,Mills,Michael Mills,4.5,0.0,a,Newcastle United,MID,Midfielder,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -686,7 +690,7 @@
 681,Bernardinho Cá,Afner Bernardinho Cá,4.5,0.0,a,Newcastle United,FWD,Forward,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 683,Armer,Daniel Armer,4.0,0.0,a,Manchester United,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 684,Munro,Reece Munro,4.0,0.0,a,Manchester United,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-685,Whittaker,Jack Whittaker,4.5,0.0,a,Sunderland,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 688,Wright,Will Wright,4.5,0.0,a,Liverpool,FWD,Forward,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 691,Benamar,Dean Benamar,4.0,0.0,a,Crystal Palace,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 678,Chambers,Luke Chambers,4.0,0.0,a,Liverpool,DEF,Defender,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+685,Whittaker,Jack Whittaker,4.5,0.0,a,Sunderland,MID,Midfielder,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
